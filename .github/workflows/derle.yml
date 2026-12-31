@@ -1,0 +1,86 @@
+name: RehberAtlas APK ve Windows EXE Derle
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  android-apk:
+    name: Android APK Derle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu İndir
+        uses: actions/checkout@v4
+
+      - name: Kaynak ZIP Dosyasını Aç
+        run: unzip -o rehberatlas_kaynak.zip -d ./app_build
+
+      - name: Node.js 20 Kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Java 17 Kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Bağımlılıkları Yükle
+        working-directory: ./app_build
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+        run: npm install
+
+      - name: Android Projesini Hazırla ve İkonları Ekle
+        working-directory: ./app_build
+        run: |
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
+          node scripts/copy-android-icons.js
+          npx cap sync android
+
+      - name: APK Derle
+        working-directory: ./app_build/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: APK Dosyasını Hazırla
+        run: cp app_build/android/app/build/outputs/apk/debug/app-debug.apk RehberAtlas-v1.1.apk
+
+      - name: Android APK İndirilebilir Yap
+        uses: actions/upload-artifact@v4
+        with:
+          name: RehberAtlas-v1.1-Android-APK
+          path: RehberAtlas-v1.1.apk
+
+  windows-exe:
+    name: Windows Portable EXE Derle
+    runs-on: windows-latest
+    steps:
+      - name: Depoyu İndir
+        uses: actions/checkout@v4
+
+      - name: Kaynak ZIP Dosyasını Aç
+        shell: pwsh
+        run: Expand-Archive -Path rehberatlas_kaynak.zip -DestinationPath ./app_build -Force
+
+      - name: Node.js 20 Kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Bağımlılıkları Yükle ve EXE Derle
+        working-directory: ./app_build
+        run: |
+          npm install
+          npx electron-builder --win portable
+
+      - name: Windows EXE İndirilebilir Yap
+        uses: actions/upload-artifact@v4
+        with:
+          name: RehberAtlas-v1.1-Windows-EXE
+          path: app_build/dist/*.exe
