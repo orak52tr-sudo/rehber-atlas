@@ -1,0 +1,2796 @@
+{
+  "id": "pack-1980s-p3",
+  "name": "1980'ler Klasikleri – Paket 3 (Final 12 Oyun)",
+  "version": "1.0",
+  "games": [
+    {
+      "id": "gng-1985",
+      "title": "Ghosts 'n Goblins",
+      "year": 1985,
+      "decade": "1980'ler",
+      "console": "Arcade",
+      "consoleColor": "#7c3aed",
+      "developer": "Capcom (Tokuro Fujiwara)",
+      "genre": "Aksiyon Platform",
+      "playtime": "1 - 3 Saat (2 Tur)",
+      "difficulty": "5/5",
+      "summary": "Şövalye Sir Arthur ile zırhını kaybetmeden (donla kalmadan!) 6 cehennem aşamasını İKİ KEZ geçip Prenses Prin Prin'i Şeytan Astaroth'tan kurtar.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Ghosts%27n%20Goblins%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Ghosts%27n%20Goblins%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Ghosts%27n%20Goblins%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Ghosts%27n%20Goblins%20%28Europe%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Ghosts%27n%20Goblins%20%28Europe%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Ghosts%27n%20Goblins%20%28Europe%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Ghosts n Goblins Arcade NES full walkthrough both loops true ending",
+        "vgmaps": "https://www.vgmaps.com/Atlas/NES/index.htm#GhostsnGoblins",
+        "strategyWiki": "https://strategywiki.org/wiki/Ghosts_'n_Goblins",
+        "hltb": "https://howlongtobeat.com/?q=Ghosts%20n%20Goblins"
+      },
+      "quickTips": [
+        "OYUNUN EN İYİ SİLAHI – HANÇER (Knife/Dagger): En hızlı fırlatılan ve düz giden silahtır! Sakın yanlışlıkla Meşale'ye (Torch) değme, oyunun en kötü silahıdır.",
+        "6. AŞAMA KRİTİK KURALI: 5. veya 6. aşamada mutlaka HAÇ / KALKAN (Cross/Shield) silahını almalısın! Bu silah elinde olmadan 6. aşama kapısından Astaroth'a geçemezsin, oyun seni geri atar!",
+        "İKİ TUR (TRUE ENDING) KURALI: Oyunu 1. kez bitirdiğinde Astaroth 'Bu sadece bir illüzyondu!' diyerek seni 1. aşamaya geri gönderir. Gerçek son için daha zor olan 2. turu da bitirmelisin!"
+      ],
+      "chapters": [
+        {
+          "id": "gng-c1",
+          "title": "Aşama 1 & 2: Mezarlık, Kırmızı İblis ve Buz Sarayı",
+          "steps": [
+            {
+              "id": "gng-1",
+              "text": "Aşama 1 (Mezarlık): Zombilerden kaçarak ilerle; mezar taşlarına 15 kez ateş edersen büyücü çıkar ama uğraşma. Kırmızı İblis (Red Arremer) ile karşılaşınca hemen üzerine koşup zıplarken ateş et (beklersen seni sürekli köşeye sıkıştırır!).",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "gng-2",
+              "text": "Boss 1 – Dev Tepegöz (Unicorn / Cyclops): Hızlıca üzerine koşar ve zıplar; Hançer ile seri ateş edip zıpladığında altından geçerek 10 vuruşta indir.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "gng-3",
+              "text": "Aşama 2 (Buz Sarayı & Devler Evi): Üst katlarda uçan Kırmızı İblisleri tek tek çekip öldür. Hareketli platformlarda zıplarken havada yön değiştiremeyeceğini unutma.",
+              "tag": ""
+            },
+            {
+              "id": "gng-4",
+              "text": "Boss 2 – İkiz Tepegözler: Önce birini odaklanıp indir, diğeri çok kolaylaşır. Hançer hızı burada hayat kurtarır.",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "gng-c2",
+          "title": "Aşama 3 & 4: Mağara, Alev Köprüsü ve Uçan Ejderha",
+          "steps": [
+            {
+              "id": "gng-5",
+              "text": "Aşama 3 (Mağara): İlk tırmanışta gizli zırhı (eğer donla kaldıysan belirli kayaya basınca çıkar) topla. Boss Ejderha (Dragon) için merdiven başında bekleyip gövdesini Hançerle tara.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "gng-6",
+              "text": "Aşama 4 (Alev Köprüsü): Hareketli platformlardan düşmeden geç; alev direkleri söndüğü an koş. Bölüm sonunda 2. Ejderha'yı indirip kaleye gir.",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "gng-c3",
+          "title": "Aşama 5, 6 & 2. Tur: Kale, İki Satan ve Final Astaroth",
+          "steps": [
+            {
+              "id": "gng-7",
+              "text": "Aşama 5 (Kale İçi): Kırmızı İblisler ve kalkanlı şövalyelerle dolu en zor tırmanış! 5. veya 6. aşamada düşen HAÇ / KALKAN (Cross/Shield) silahını mutlaka kuşan!",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "gng-8",
+              "text": "Aşama 6 (Üst Kule): Boss akını! 2 Tepegöz, Ejderha ve 2 Satan (Uçan Şeytan) art arda gelir. Haç/Kalkan mermileri düşman ateşlerini yok ederek sana kalkan olur!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "gng-9",
+              "text": "FİNAL BOSS – ASTAROTH (1. Tur + 2. Tur): Sadece kafasına vur! Karnındaki yüz ateş püskürtür; eğilip kalkarak kafasını Haç/Kalkan ile tara. 1. tur bitince aynı 6 aşamayı 2. kez bitirip Gerçek Son'a ulaş!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "gng-map-1",
+          "name": "Şeytan Diyarı 6 Aşama & 2. Tur Döngü Haritası",
+          "theme": "castle",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "Mezarlık → Buz Sarayı → Mağara → Alev Köprüsü → Kale (Haç Al!) → Astaroth (2 Tur)",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 410,
+              "w": 340,
+              "h": 220,
+              "fill": "#1e293b",
+              "stroke": "#94a3b8",
+              "label": "AŞAMA 1–2: MEZARLIK & BUZ SARAYI"
+            },
+            {
+              "kind": "room",
+              "x": 430,
+              "y": 310,
+              "w": 340,
+              "h": 270,
+              "fill": "#3b2314",
+              "stroke": "#f59e0b",
+              "label": "AŞAMA 3–4: MAĞARA & ALEV KÖPRÜSÜ"
+            },
+            {
+              "kind": "room",
+              "x": 815,
+              "y": 90,
+              "w": 340,
+              "h": 490,
+              "fill": "#450a0a",
+              "stroke": "#c084fc",
+              "label": "AŞAMA 5–6: ŞEYTAN KALESİ & ASTAROTH"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 135 530 L 315 530 L 600 450 L 985 460 L 985 180",
+              "color": "#c084fc",
+              "dashed": false
+            },
+            {
+              "d": "M 920 165 Q 520 85 135 495",
+              "color": "#f43f5e",
+              "dashed": true
+            }
+          ],
+          "pins": [
+            {
+              "id": "gng-p1",
+              "x": 135,
+              "y": 530,
+              "type": "start",
+              "name": "Aşama 1: Mezarlık & Kırmızı İblis",
+              "desc": "İlk Hançeri (Knife) bul ve Kırmızı İblis'i agresif indir.",
+              "stepId": "gng-1"
+            },
+            {
+              "id": "gng-p2",
+              "x": 315,
+              "y": 530,
+              "type": "boss",
+              "name": "Aşama 2: İkiz Tepegözler",
+              "desc": "Önce birine odaklan, zıplayınca altından geç.",
+              "stepId": "gng-4"
+            },
+            {
+              "id": "gng-p3",
+              "x": 600,
+              "y": 450,
+              "type": "boss",
+              "name": "Aşama 3–4: Mağara & Ejderhalar",
+              "desc": "Merdiven kenarında güvenle Ejderha'yı tara.",
+              "stepId": "gng-5"
+            },
+            {
+              "id": "gng-p4",
+              "x": 985,
+              "y": 455,
+              "type": "secret",
+              "name": "Aşama 5: HAÇ / KALKAN ZORUNLU!",
+              "desc": "Bu silah olmadan 6. aşama kapısı açılmaz!",
+              "stepId": "gng-7"
+            },
+            {
+              "id": "gng-p5",
+              "x": 985,
+              "y": 180,
+              "type": "boss",
+              "name": "Aşama 6: Astaroth (2 Tur = Gerçek Son)",
+              "desc": "1. tur illüzyondur; 2. tur sonunda Prenses kurtulur!",
+              "stepId": "gng-9"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Kırmızı İblis (Red Arremer)",
+          "hp": "3-4 Vuruş",
+          "weakness": "Agresif Yaklaşım + Hançer",
+          "pattern": "Sen ateş ettiğinde havaya sıçrayıp mermiden kaçar, sonra dalış yapar.",
+          "strategy": "Uzaktan ateş etme! Üzerine yürü, havalanıp dalışa geçtiği an zıplayıp yüzüne seri Hançer salla."
+        },
+        {
+          "name": "Astaroth (Final Boss)",
+          "hp": "Yüksek",
+          "weakness": "Haç / Kalkan (Kafa Hedefi)",
+          "pattern": "Hem kafasından hem karnındaki yüzden alev ve lazer atar.",
+          "strategy": "Haç/Kalkan mermileri onun ateşlerini keser; orta mesafede durup kafasına sürekli atış yap."
+        }
+      ],
+      "items": [
+        {
+          "name": "Hançer (Dagger/Knife)",
+          "location": "Aşama 1–5 küpleri",
+          "effect": "En hızlı ve en güvenilir silah; 5. aşamaya kadar elinden bırakma."
+        },
+        {
+          "name": "Haç / Kalkan (Cross/Shield)",
+          "location": "Aşama 5 ve 6",
+          "effect": "Düşman mermilerini yok eder; 6. aşama son kapısı için ZORUNLUDUR."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "NES: Bölüm Seçme Hilesi (Stage Select)",
+          "code": "Başlık ekranında [RIGHT] basılı tut, [B] tuşuna 3 kez bas -> bırak -> [UP] [B]x3 -> [LEFT] [B]x3 -> [DOWN] [B]x3 -> [START]",
+          "desc": "NES sürümünde 1'den 6'ya istediğin aşamadan doğrudan başlamanı sağlar!"
+        }
+      ]
+    },
+    {
+      "id": "outrun-1986",
+      "title": "OutRun",
+      "year": 1986,
+      "decade": "1980'ler",
+      "console": "Arcade",
+      "consoleColor": "#f43f5e",
+      "developer": "Sega AM2 (Yu Suzuki)",
+      "genre": "Arcade Yarış",
+      "playtime": "10 - 20 Dk (5 Farklı Bitiş)",
+      "difficulty": "3/5",
+      "summary": "Kırmızı Ferrari Testarossa üstü açık spor arabanla 15 farklı bölge ve 5 farklı bitiş (A–E) arasından kendi rotanı seçip zamana karşı yarış.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III/Named_Boxarts/OutRun%20%28World%29.png",
+        "title": "https://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III/Named_Titles/OutRun%20%28World%29.png",
+        "snap": "https://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III/Named_Snaps/OutRun%20%28World%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/OutRun%20%28USA%2C%20Europe%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Titles/OutRun%20%28USA%2C%20Europe%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/OutRun%20%28USA%2C%20Europe%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "OutRun 1986 arcade all 5 routes A B C D E walkthrough",
+        "vgmaps": "https://www.vgmaps.com/Atlas/MasterSystem/index.htm#OutRun",
+        "strategyWiki": "https://strategywiki.org/wiki/Out_Run",
+        "hltb": "https://howlongtobeat.com/?q=OutRun"
+      },
+      "quickTips": [
+        "VİTES KURALI: Yarışa daima LOW (Düşük) viteste başla; hızın 170–180 km/s'ye ulaştığında HIGH (Yüksek) vitese çek! Keskin virajlarda veya çimene çıktığında hızın 170'in altına düşerse hemen tekrar LOW'a al, yoksa araba çok geç hızlanır.",
+        "GENEL ZORLUK KURALI: Her yol ayrımında SOLA dönmek (A Bitişine doğru) EN KOLAY rotayı, SAĞA dönmek (E Bitişine doğru) EN ZOR rotayı verir!",
+        "Yüksek Hızda Viraj Tekniği (Gear-Shift Drift): Keskin viraja girerken fren yapmak yerine vitesi anlık HIGH → LOW → HIGH yaparsan hızını neredeyse hiç kaybetmeden virajı dönersin!"
+      ],
+      "chapters": [
+        {
+          "id": "or-c1",
+          "title": "1. Aşama: Başlangıç (Coconut Beach) ve En Kolay Rota (Bitiş A)",
+          "steps": [
+            {
+              "id": "or-1",
+              "text": "Başlangıçta radyo kanalını seç (Magical Sound Shower, Passing Breeze veya Splash Wave). Coconut Beach'te 180 km/s'de HIGH vitese geç.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "or-2",
+              "text": "EN KOLAY BİTİŞ (Rota A - Hep SOL): Coconut Beach -> Gateway (Sol) -> Devil's Canyon (Sol) -> Cloudy Mountain (Sol) -> Autobahn (Sol) -> Bitiş A! İlk bitirişin için mükemmeldir.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "or-3",
+              "text": "Trafik arabaları daima kendi şeritlerinde sabit gider; sollama yaparken yolun orta çizgisini takip etmek iki aracın arasından geçmeni kolaylaştırır.",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "id": "or-c2",
+          "title": "2. Aşama: Orta Rotalar (B, C, D) ve En Zor Rota (Bitiş E)",
+          "steps": [
+            {
+              "id": "or-4",
+              "text": "Bitiş B, C ve D: Her kontrol noktasında (Checkpoint) sağa veya sola kırarak piramit ağacındaki 15 bölgenin tamamını (Old Capital, Wilderness, Wheat Field, Lakeside, Vineyard) gezebilirsin.",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "or-5",
+              "text": "EN ZOR MEYDAN OKUMA (Rota E - Hep SAĞ): Coconut Beach -> Alps (Sağ) -> Desert (Sağ) -> Stone Hill (Sağ) -> Death Valley (Sağ) -> Bitiş E! Çok dar virajlar ve yoğun trafik vardır; virajlarda gazı yarım saniye kesip LOW-HIGH tekniğini uygula.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "or-6",
+              "text": "5 Farklı Bitiş Sahnesi: A'dan E'ye her hedefte farklı bir kupa/kutlama animasyonu vardır (en komiği Bitiş D'de arabanın dağılması, en görkemlisi Bitiş E'nin şampiyonluk sahnesidir!).",
+              "tag": "KAÇIRILABİLİR"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "or-map-1",
+          "name": "OutRun 15 Bölge & 5 Bitiş (A–E) Piramit Rota Haritası",
+          "theme": "overworld",
+          "width": 1200,
+          "height": 720,
+          "subtitle": "Sol = Daha Kolay (Bitiş A) • Sağ = Daha Zor (Bitiş E) • Toplam 16 Farklı Yol Kombinasyonu",
+          "layers": [
+            {
+              "kind": "island",
+              "points": "50,270 250,270 250,450 50,450",
+              "fill": "#0369a1",
+              "stroke": "#38bdf8",
+              "label": "1: COCONUT BEACH",
+              "lx": 65,
+              "ly": 305
+            },
+            {
+              "kind": "island",
+              "points": "300,150 530,150 530,570 300,570",
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "2–3: GATEWAY / ALPS / CANYON",
+              "lx": 315,
+              "ly": 185
+            },
+            {
+              "kind": "island",
+              "points": "580,85 830,85 830,635 580,635",
+              "fill": "#78350f",
+              "stroke": "#f59e0b",
+              "label": "4: CLOUDY / DESERT / STONE HILL",
+              "lx": 595,
+              "ly": 120
+            },
+            {
+              "kind": "island",
+              "points": "880,55 1150,55 1150,665 880,665",
+              "fill": "#450a0a",
+              "stroke": "#f43f5e",
+              "label": "5: BİTİŞ A (KOLAY) → E (EN ZOR)",
+              "lx": 895,
+              "ly": 90
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 150 360 L 415 240 L 705 170 L 1015 150",
+              "color": "#4ade80",
+              "dashed": false
+            },
+            {
+              "d": "M 150 360 L 415 360 L 705 360 L 1015 360",
+              "color": "#facc15",
+              "dashed": true
+            },
+            {
+              "d": "M 150 360 L 415 480 L 705 550 L 1015 585",
+              "color": "#ef4444",
+              "dashed": false
+            }
+          ],
+          "pins": [
+            {
+              "id": "or-p1",
+              "x": 150,
+              "y": 360,
+              "type": "start",
+              "name": "1. Aşama: Coconut Beach",
+              "desc": "180 km/s'de HIGH vitese geç. İlk ayrım: Sol (Gateway) / Sağ (Alps).",
+              "stepId": "or-1"
+            },
+            {
+              "id": "or-p2",
+              "x": 415,
+              "y": 240,
+              "type": "item",
+              "name": "Sol Rota: Gateway -> Devil's Canyon",
+              "desc": "Geniş yollar, en güvenli zaman kazanma hattı.",
+              "stepId": "or-2"
+            },
+            {
+              "id": "or-p3",
+              "x": 705,
+              "y": 360,
+              "type": "secret",
+              "name": "Orta Rotalar (Old Capital & Wilderness)",
+              "desc": "Sağ-sol karışık dönerek B, C ve D bitişlerini aç.",
+              "stepId": "or-4"
+            },
+            {
+              "id": "or-p4",
+              "x": 1015,
+              "y": 150,
+              "type": "item",
+              "name": "Bitiş A (Autobahn - En Kolay)",
+              "desc": "Hep sola giderek ulaşılan ilk bitiş.",
+              "stepId": "or-2"
+            },
+            {
+              "id": "or-p5",
+              "x": 1015,
+              "y": 585,
+              "type": "boss",
+              "name": "Bitiş E (Death Valley - En Zor!)",
+              "desc": "Hep sağa giderek ulaşılan ustalık rotası!",
+              "stepId": "or-5"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Death Valley & Stone Hill (Rota E Virajları)",
+          "hp": "Süre Sınırı",
+          "weakness": "LOW–HIGH Vites Kaydırma",
+          "pattern": "Dar uçurum virajları ve art arda çıkan kamyonlar.",
+          "strategy": "Viraj tabelasını gördüğün an vitesi 0.3 sn LOW'a çekip tekrar HIGH'a at; araba yola yapışır ve savrulmaz."
+        }
+      ],
+      "items": [
+        {
+          "name": "3 Radyo İstasyonu",
+          "location": "Yarış başlangıç ekranı",
+          "effect": "Magical Sound Shower, Passing Breeze ve Splash Wave efsane müzikleri."
+        },
+        {
+          "name": "Mega Drive / SMS Özel: Ekstra 4. Şarkı",
+          "location": "Mega Drive Radyo ekranı",
+          "effect": "Step on Beat (sadece ev konsolu sürümüne özel 4. parça)."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "HIGH-LOW Viraj Drift Tekniği (Hız Koruma)",
+          "code": "Keskin virajda frene basma: Vitesi hızlıca [HIGH] -> [LOW] -> [HIGH] yap",
+          "desc": "Fren yapmadan arabanın tutuşunu artırıp 293 km/s'ye yakın hızla viraj dönmeni sağlar!"
+        },
+        {
+          "title": "Master System: Gizli Müzik Testi",
+          "code": "Başlık ekranında [UP] + [DOWN] + [1] + [2] kombinasyonları / Seçenekler",
+          "desc": "Oyunun tüm synth müziklerini dinleyebilirsin."
+        }
+      ]
+    },
+    {
+      "id": "rtype-1987",
+      "title": "R-Type",
+      "year": 1987,
+      "decade": "1980'ler",
+      "console": "PC Engine",
+      "consoleColor": "#0ea5e9",
+      "developer": "Irem",
+      "genre": "Yatay Shoot 'em up",
+      "playtime": "1 - 2 Saat (8 Aşama)",
+      "difficulty": "5/5",
+      "summary": "R-9 Arrowhead uzay savaşçısı ve yok edilemez Force poduyla 8 ölümcül uzaylı aşamasını geçip Bydo İmparatorluğu'nun çekirdeğini yok et.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Boxarts/R-Type%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Titles/R-Type%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Snaps/R-Type%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III/Named_Boxarts/R-Type%20%28World%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III/Named_Titles/R-Type%20%28World%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III/Named_Snaps/R-Type%20%28World%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "R-Type arcade PC Engine full walkthrough all 8 stages 1cc",
+        "vgmaps": "https://www.vgmaps.com/Atlas/TG16/index.htm#RType",
+        "strategyWiki": "https://strategywiki.org/wiki/R-Type",
+        "hltb": "https://howlongtobeat.com/?q=R-Type"
+      },
+      "quickTips": [
+        "FORCE POD'UNU KALKAN GİBİ KULLAN: Force podu asla yok olmaz ve normal düşman mermilerini yutar! Arkadan düşman geliyorsa podu arkana tak, dar koridorlarda ise önüne fırlatıp düşmanları ez!",
+        "EN İYİ LAZER SEÇİMİ: Mavi (Yansıyan Lazer) kapalı koridorlar ve 2. aşama için harikadır; Kırmızı (Karşı-Hava Lazeri) ise en yüksek düz hasarı verir ve 3., 6., 7. aşamalarda hayat kurtarır!",
+        "Dalga Topu (Wave Cannon): Ateş tuşuna basılı tutup alttaki 'BEAM' barını doldurarak duvar/zırh delen dev plazma ışını at; bossları açılışta vurmak için mükemmeldir."
+      ],
+      "chapters": [
+        {
+          "id": "rt-c1",
+          "title": "Aşama 1 - 4: Bydo Girişi, Mağara, Dev Savaş Gemisi ve Fabrika",
+          "steps": [
+            {
+              "id": "rt-1",
+              "text": "Aşama 1: İlk kırmızı kapsülden Force Pod'u al! Boss Dobkeratops'un karnındaki çekirdeğe dolu Wave Cannon sık ve Force podunu doğrudan çekirdeğin içine fırlatıp saniyeler içinde erit!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rt-2",
+              "text": "Aşama 2 (Biyolojik Mağara): Mavi yansıyan lazeri al! Boss Gomander'da (kalp) önce koruyucu solucanları (Insu) bekle, kalp açılınca Force podunu üstüne oturtup vur.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rt-3",
+              "text": "Aşama 3 (Dev Savaş Gemisi - Efsane Bölüm!): Tüm bölüm tek bir devasa uzay gemisinin etrafında geçer! Önce alt motorları geç, geminin arkasına dolanıp Force podunu arkana takarak motor egzozundan kaç ve çekirdeği patlat!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rt-4",
+              "text": "Aşama 4 (Üs): Yolu kapatan robotları (Compiler) hızlıca vur. Boss 3 parçaya bölünüp birleşir; önce sol-sağ parçaları, sonra ortayı vur.",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "rt-c2",
+          "title": "Aşama 5 - 8: Yuva, Taşıma Bandı, Çöp Alanı ve Bydo İmparatoru",
+          "steps": [
+            {
+              "id": "rt-5",
+              "text": "Aşama 5 (Yuva): Force podunu öne/arkaya sıkça değiştir. Boss Bellmite çevresindeki topları savururken aradan Wave Cannon geçir.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rt-6",
+              "text": "Aşama 6 (En Zor Kontrol Noktası!): Dar raylı taşıma robotlarından ezilmemek için ezberlenmiş alt-üst yolu izle; burada ölürsen silahsız geçmek çok zordur, mutlaka hız (Speed Up) + Kırmızı/Mavi lazer koru!",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "rt-7",
+              "text": "Aşama 7 (Çöp Üssü): Zırhlı duvarı (Bronco) kırmak için tam dolu Wave Cannon ve kırmızı lazerle üst zayıf noktayı tara.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rt-8",
+              "text": "Aşama 8 (Bydo Çekirdeği - Final): Ekrandaki dar organik tünelden geçip Bydo İmparatoru'na ulaş! Force podunu tam çekirdeğin önündeki bariyere yasla, açılan boşluktan Wave Cannon + seri ateşle imparatorluğu yok et!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "rt-map-1",
+          "name": "Bydo İmparatorluğu 8 Aşama & Dev Gemi Operasyon Haritası",
+          "theme": "scifi",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "Aşama 1–3 (Dev Savaş Gemisi) → Aşama 4–6 (Fabrika & Raylar) → Aşama 7–8 (Bydo Çekirdeği)",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 85,
+              "w": 350,
+              "h": 250,
+              "fill": "#0c2d48",
+              "stroke": "#38bdf8",
+              "label": "AŞAMA 1–2: GİRİŞ & MAĞARA"
+            },
+            {
+              "kind": "room",
+              "x": 430,
+              "y": 85,
+              "w": 720,
+              "h": 250,
+              "fill": "#1e293b",
+              "stroke": "#f59e0b",
+              "label": "AŞAMA 3–5: DEV SAVAŞ GEMİSİ, FABRİKA & YUVA"
+            },
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 395,
+              "w": 520,
+              "h": 240,
+              "fill": "#3b0764",
+              "stroke": "#c084fc",
+              "label": "AŞAMA 6–7: RAYLI KORİDOR & ÇÖP DUVARI"
+            },
+            {
+              "kind": "room",
+              "x": 605,
+              "y": 395,
+              "w": 545,
+              "h": 240,
+              "fill": "#450a0a",
+              "stroke": "#f43f5e",
+              "label": "AŞAMA 8: BYDO ÇEKİRDEĞİ (FİNAL)"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 135 215 L 590 215 L 1035 215 L 1035 360 L 160 360 L 160 515 L 980 515",
+              "color": "#38bdf8",
+              "dashed": false
+            }
+          ],
+          "pins": [
+            {
+              "id": "rt-p1",
+              "x": 135,
+              "y": 215,
+              "type": "start",
+              "name": "Aşama 1: Dobkeratops",
+              "desc": "Force Pod'u çekirdeğin içine fırlat!",
+              "stepId": "rt-1"
+            },
+            {
+              "id": "rt-p2",
+              "x": 580,
+              "y": 215,
+              "type": "boss",
+              "name": "Aşama 3: Dev Uzay Gemisi",
+              "desc": "Alttan geç, arkaya dolan, Force'u arkana tak!",
+              "stepId": "rt-3"
+            },
+            {
+              "id": "rt-p3",
+              "x": 200,
+              "y": 515,
+              "type": "secret",
+              "name": "Aşama 6: Raylı Taşıma Tuzağı",
+              "desc": "Ölmeden geçmek kritik; Speed Up + Lazeri koru.",
+              "stepId": "rt-6"
+            },
+            {
+              "id": "rt-p4",
+              "x": 965,
+              "y": 515,
+              "type": "boss",
+              "name": "Aşama 8: Bydo İmparatoru (Final)",
+              "desc": "Force podu kalkan yapıp Wave Cannon ile çekirdeği patlat!",
+              "stepId": "rt-8"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Dobkeratops (Aşama 1)",
+          "hp": "Orta",
+          "weakness": "İçine Fırlatılan Force Pod",
+          "pattern": "Kuyruğunu sallar ve ağzından ateş topları atar.",
+          "strategy": "Force podunu tam karnındaki çekirdeğe yapıştırıp kenardan güvenle vur; 5 saniyede patlar."
+        },
+        {
+          "name": "Bydo İmparatoru (Aşama 8 Final)",
+          "hp": "Yüksek",
+          "weakness": "Tam Dolu Wave Cannon + Force Kalkanı",
+          "pattern": "Sürekli küçük parazitler ve mermi dalgaları yollar.",
+          "strategy": "Force podu öne takılıyken tüm mermileri engeller; çekirdek açıldığı an tam şarj Wave Cannon patlat."
+        }
+      ],
+      "items": [
+        {
+          "name": "Force Pod (Kırmızı / Mavi / Sarı Lazer)",
+          "location": "Kırmızı taşıyıcı kapsüller",
+          "effect": "Kırmızı: Güçlü düz ışın. Mavi: Duvarlardan seker. Sarı: Zeminde/tavanda sürünür."
+        },
+        {
+          "name": "Bits (2 Uydu) & Güdümlü Füze",
+          "location": "Kapsüller",
+          "effect": "Üstte ve altta koruyucu 2 uydu ekler ve mermileri emer."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "Master System: Gizli Aşama (Secret Stage) & Bölüm Seçme",
+          "code": "Aşama 4'te üstteki gizli boşluktan geç (Gizli Aşama) / Pause + [UP][UP][DOWN][DOWN][LEFT][RIGHT][LEFT][RIGHT] (Ses Testi)",
+          "desc": "Sega Master System sürümünde sadece o konsola özel gizli bir ekstra bölüm bulunur!"
+        },
+        {
+          "title": "PC Engine: Bölüm Seçme (Stage Select)",
+          "code": "Başlık ekranında [RUN] yerine [SELECT] + yön tuşları / Japonca sürümde [RIGHT]x10 + [II]",
+          "desc": "Doğrudan istediğin aşamada pratik yapmanı sağlar."
+        }
+      ]
+    },
+    {
+      "id": "blastermaster-1988",
+      "title": "Blaster Master",
+      "year": 1988,
+      "decade": "1980'ler",
+      "console": "NES",
+      "consoleColor": "#dc2626",
+      "developer": "Sunsoft",
+      "genre": "Aksiyon Macera / Metroidvania",
+      "playtime": "5 - 8 Saat",
+      "difficulty": "5/5",
+      "summary": "Kaçan kurbağası Fred'in peşinden yeraltına düşen Jason ile zırhlı tank SOPHIA III'ü geliştirip 8 devasa bölgedeki mutant bossları yok et.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Blaster%20Master%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Blaster%20Master%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Blaster%20Master%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Blaster%20Master%20%28Europe%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Blaster%20Master%20%28Europe%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Blaster%20Master%20%28Europe%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Blaster Master NES full walkthrough all 8 areas pause trick",
+        "vgmaps": "https://www.vgmaps.com/Atlas/NES/index.htm#BlasterMaster",
+        "strategyWiki": "https://strategywiki.org/wiki/Blaster_Master",
+        "hltb": "https://howlongtobeat.com/?q=Blaster%20Master"
+      },
+      "quickTips": [
+        "EFSANEVİ PAUSE (DURAKLATMA) HİLESİ: Üstten bakışlı (yaya) boss savaşlarında (Bölüm 2, 4, 6 ve 7!) bossa 1 El Bombası (Grenade) at, bomba TAM PATLARKEN [START] ile oyunu duraklat! Oyun duraklatılmışken bomba hasarı saniyede 60 kez işlemeye devam eder — 3 saniye bekleyip [START]'a tekrar bastığında boss ANINDA ÖLÜR!",
+        "Yaya (üstten bakışlı) bölümlerde silah seviyen (GUN barı) hasar alınca düşer! Maksimum seviye 8'deki dalgalı ışın duvarlardan geçer; bunu korumaya çalış.",
+        "Oyunda kayıt/şifre sistemi yoktur ve sadece 4 Continue hakkın vardır — tankın (SOPHIA) canı azalınca küçük böcekleri kesip can topla."
+      ],
+      "chapters": [
+        {
+          "id": "bm-c1",
+          "title": "Bölge 1 - 4: Hyper Silah, Crusher, Hover ve Anahtar",
+          "steps": [
+            {
+              "id": "bm-1",
+              "text": "Bölge 1 (Orman & Mağara): SOPHIA tankıyla sağa/aşağı ilerle, yaya kapıdan girip 1. Boss (Dev Mutant)'ı el bombalarıyla yen -> HYPER (Zırh delen tank topu) kazan!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bm-2",
+              "text": "Bölge 2 (Kale): Bölge 1'deki kırılabilir blokları Hyper ile kırıp 2. Bölgeye geç. Boss 2'yi (Pause + Bomba hilesiyle 3 saniyede!) yen -> CRUSHER (Kaya kıran top) kazan!",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "bm-3",
+              "text": "Bölge 3 (Fabrika): Bölge 2'nin sol altından ulaş. Boss 3 (Çoklu Kafa) için duvar arkasından dalga silahıyla vur -> HOVER (Tank Uçuşu!) açılır!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bm-4",
+              "text": "Bölge 4 (Yeraltı Harabeleri): Bölge 1'in sol üstüne HOVER ile uçarak gir! Boss 4'ü (Dev Yengeç) bomba/pause ile indir -> ANAHTAR (Key) kazan!",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "bm-c2",
+          "title": "Bölge 5 - 8: Dalış, Duvar Tırmanışı ve Final Boss Plutonium Boss",
+          "steps": [
+            {
+              "id": "bm-5",
+              "text": "Bölge 5 (Su Dünyası): Bölge 3'ün altından Anahtar ile aç! Su altı bossu Dev Yengeç 2'yi yen -> DIVE (Tank artık su altında yüzebilir!)",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bm-6",
+              "text": "Bölge 6 (Buz Diyarı): Bölge 2'nin su altı geçidinden DIVE ile geç! Boss 6 (Buz Yengeci)'ni bomba ile yen -> WALL 1 (Duvarlara tırmanma!)",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bm-7",
+              "text": "Bölge 7 (Lav Mağarası): Bölge 3'ten WALL 1 ile duvarlara tırmanarak ulaş! Boss 7 (Dev Kurbağa Fred!)'yi yen -> WALL 2 (Tavanlarda yürüme!)",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bm-8",
+              "text": "Bölge 8 (Final Üssü): Bölge 2'deki yüksek tavandan WALL 2 ile geç! Zehirli dikenlere dikkat. Finalde 2 aşamalı UNDERWORLD LORD & PLUTONIUM BOSS'u yüksek seviyeli silah + el bombalarıyla yenip kurbağan Fred'i kurtar!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "bm-map-1",
+          "name": "Blaster Master 8 Yeraltı Bölgesi & SOPHIA Yükseltme Ağı",
+          "theme": "scifi",
+          "width": 1200,
+          "height": 720,
+          "subtitle": "Her Boss SOPHIA Tankına Yeni Yetenek Verir: Hyper → Crusher → Hover → Key → Dive → Wall 1 → Wall 2",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 240,
+              "w": 250,
+              "h": 190,
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "BÖLGE 1 (HYPER)"
+            },
+            {
+              "kind": "room",
+              "x": 340,
+              "y": 240,
+              "w": 250,
+              "h": 190,
+              "fill": "#1e3a8a",
+              "stroke": "#60a5fa",
+              "label": "BÖLGE 2 (CRUSHER)"
+            },
+            {
+              "kind": "room",
+              "x": 635,
+              "y": 240,
+              "w": 250,
+              "h": 190,
+              "fill": "#334155",
+              "stroke": "#94a3b8",
+              "label": "BÖLGE 3 (HOVER)"
+            },
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 40,
+              "w": 250,
+              "h": 160,
+              "fill": "#3b2314",
+              "stroke": "#f59e0b",
+              "label": "BÖLGE 4 (KEY)"
+            },
+            {
+              "kind": "room",
+              "x": 635,
+              "y": 470,
+              "w": 250,
+              "h": 175,
+              "fill": "#0c4a6e",
+              "stroke": "#38bdf8",
+              "label": "BÖLGE 5 (DIVE)"
+            },
+            {
+              "kind": "room",
+              "x": 340,
+              "y": 470,
+              "w": 250,
+              "h": 175,
+              "fill": "#164e63",
+              "stroke": "#67e8f9",
+              "label": "BÖLGE 6 (WALL 1)"
+            },
+            {
+              "kind": "room",
+              "x": 925,
+              "y": 240,
+              "w": 235,
+              "h": 190,
+              "fill": "#7c2d12",
+              "stroke": "#fb923c",
+              "label": "BÖLGE 7 (WALL 2)"
+            },
+            {
+              "kind": "room",
+              "x": 340,
+              "y": 40,
+              "w": 545,
+              "h": 160,
+              "fill": "#450a0a",
+              "stroke": "#f43f5e",
+              "label": "BÖLGE 8: PLUTONIUM BOSS (FİNAL)"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 295 335 L 340 335 M 590 335 L 635 335 M 170 240 L 170 200 M 760 430 L 760 470 M 465 430 L 465 470 M 885 335 L 925 335 M 465 240 L 465 200",
+              "color": "#facc15",
+              "dashed": true
+            }
+          ],
+          "pins": [
+            {
+              "id": "bm-p1",
+              "x": 170,
+              "y": 335,
+              "type": "start",
+              "name": "Bölge 1: Başlangıç & Hyper",
+              "desc": "İlk boss sonrası tank topun güçlenir.",
+              "stepId": "bm-1"
+            },
+            {
+              "id": "bm-p2",
+              "x": 465,
+              "y": 335,
+              "type": "boss",
+              "name": "Bölge 2: Crusher (Merkez Kavşak)",
+              "desc": "Bölge 6 (Su) ve Bölge 8 (Tavan) girişleri buradadır!",
+              "stepId": "bm-2"
+            },
+            {
+              "id": "bm-p3",
+              "x": 760,
+              "y": 335,
+              "type": "boss",
+              "name": "Bölge 3: Hover (Uçuş)",
+              "desc": "Hover ile Bölge 1 üstünden Bölge 4'e uç.",
+              "stepId": "bm-3"
+            },
+            {
+              "id": "bm-p4",
+              "x": 170,
+              "y": 125,
+              "type": "item",
+              "name": "Bölge 4: Anahtar (Key)",
+              "desc": "Bölge 5'in kilidini açar.",
+              "stepId": "bm-4"
+            },
+            {
+              "id": "bm-p5",
+              "x": 760,
+              "y": 560,
+              "type": "boss",
+              "name": "Bölge 5 (Dive) & Bölge 6 (Wall 1)",
+              "desc": "Su altı ve buz bosslarında Bomba+Pause hilesi çalışır!",
+              "stepId": "bm-5"
+            },
+            {
+              "id": "bm-p6",
+              "x": 1040,
+              "y": 335,
+              "type": "boss",
+              "name": "Bölge 7: Dev Kurbağa & Wall 2",
+              "desc": "Tavan yürüme gücünü al ve Bölge 2'ye dön!",
+              "stepId": "bm-7"
+            },
+            {
+              "id": "bm-p7",
+              "x": 610,
+              "y": 125,
+              "type": "boss",
+              "name": "Bölge 8: Plutonium Boss (Final)",
+              "desc": "Wall 2 ile Bölge 2'nin tavanından gir!",
+              "stepId": "bm-8"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Bölge 2, 4, 6 & 7 Bossları",
+          "hp": "Yüksek",
+          "weakness": "El Bombası + START Duraklatma Hilesi",
+          "pattern": "Oda içinde dolaşır ve yoğun ateş açar.",
+          "strategy": "Bossa el bombası at, patlama anında [START]'a bas ve 3 saniye bekle; duraklatmayı kaldırınca boss anında patlar!"
+        },
+        {
+          "name": "Plutonium Boss (Final - 2 Aşama)",
+          "hp": "Çok Yüksek",
+          "weakness": "Seviye 8 Silah + El Bombaları",
+          "pattern": "1. formda elektrik kırbacı, 2. formda lazer yağmuru atar.",
+          "strategy": "Alt köşeden yukarı ateş edip 1. formda kafa hizasında el bombası salla; 2. formda ritmik sağ-sol kaçarak bitir."
+        }
+      ],
+      "items": [
+        {
+          "name": "SOPHIA 7 Yükseltmesi",
+          "location": "Bölge 1–7 Bossları",
+          "effect": "Hyper, Crusher, Hover, Key, Dive, Wall 1, Wall 2."
+        },
+        {
+          "name": "Güdümlü Füze & 3'lü Füze",
+          "location": "Mavi kapsüller",
+          "effect": "Tank modunda ekran temizleyen özel mühimmatlar."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "Efsanevi El Bombası + Pause Boss Eritme Hilesi",
+          "code": "Yaya bossa [B] ile El Bombası at -> Patlama anında [START] bas -> 3-4 sn bekle -> [START] bas",
+          "desc": "Bölüm 2, 4, 6 ve 7 bosslarını tek bir bombayla 3 saniyede yok eder!"
+        }
+      ]
+    },
+    {
+      "id": "dq3-1988",
+      "title": "Dragon Quest III",
+      "year": 1988,
+      "decade": "1980'ler",
+      "console": "NES",
+      "consoleColor": "#2563eb",
+      "developer": "Chunsoft / Enix (Yuji Horii)",
+      "genre": "JRPG",
+      "playtime": "25 - 35 Saat",
+      "difficulty": "4/5",
+      "summary": "Babası Ortega'nın izinden giden Kahraman ile kendi 4 kişilik takımını kur, 6 Küre'yi topla, Baramos'u yen ve Karanlık Dünya Alefgard'da Zoma ile yüzleş.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Dragon%20Warrior%20III%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Dragon%20Warrior%20III%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Dragon%20Warrior%20III%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Dragon%20Quest%20III%20-%20Soshite%20Densetsu%20e...%20%28Japan%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Dragon%20Quest%20III%20-%20Soshite%20Densetsu%20e...%20%28Japan%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Dragon%20Quest%20III%20-%20Soshite%20Densetsu%20e...%20%28Japan%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Dragon Warrior 3 NES full walkthrough all 6 orbs Zoma",
+        "vgmaps": "https://www.vgmaps.com/Atlas/NES/index.htm#DragonWarriorIII",
+        "strategyWiki": "https://strategywiki.org/wiki/Dragon_Quest_III",
+        "hltb": "https://howlongtobeat.com/?q=Dragon%20Quest%20III"
+      },
+      "quickTips": [
+        "EN İYİ BAŞLANGIÇ TAKIMI (Patty's Party Planning): Kahraman + Savaşçı (Soldier/Warrior) + Rahip (Pilgrim/Priest) + Büyücü (Wizard/Mage). 20. seviyede Dharma Tapınağı'nda (Alltrades Abbey) Rahip veya Büyücü'yü BİLGİN'e (Sage) çevirmek (Zen Book ile!) tüm oyun dengesini lehine çevirir!",
+        "ÇOK ÖNEMLİ: 20. seviyede Soytarı (Goof-Off / Gadabout) sınıfındaki bir karakter, Zen Kitabı'na (Words of Wisdom) GEREK KALMADAN doğrudan Bilgin (Sage) olabilir!",
+        "6 Küre (Orbs) ve Baramos oyunun sadece YARISIDIR! Baramos'u yendikten sonra 1. oyunun dünyası Alefgard açılır ve gerçek final bossu ZOMA seni bekler."
+      ],
+      "chapters": [
+        {
+          "id": "dq3-c1",
+          "title": "1. Bölüm: Aliahan, 3 Anahtar ve Geminin Alınması",
+          "steps": [
+            {
+              "id": "dq3-1",
+              "text": "Aliahan'da kraldan görevi al ve Patty'den 3 yoldaşını seç. Reeve kuzeyindeki kulede Hırsız Anahtarı'nı (Thief's Key) al!",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "dq3-2",
+              "text": "Romaly ve Kanave üzerinden güneydeki Piramit'e git! Büyülü Anahtar'ı (Magic Key) mutlaka al (tüm kırmızı kapıları açar).",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "dq3-3",
+              "text": "Portoga kralına Bahama'dan Karabiber (Black Pepper) getir -> GEMİ'yi (Ship) kazan! Artık tüm dünya haritası sana açık.",
+              "tag": ""
+            },
+            {
+              "id": "dq3-4",
+              "text": "Lancel'den Görünmezlik Otu al -> Edina Kalesi'ne görünmez girip Susuzluk Testisi'ni al -> Sığ denizde kullanıp Son Anahtar'ı (Final Key) kazan!",
+              "tag": "GİZLİ"
+            }
+          ]
+        },
+        {
+          "id": "dq3-c2",
+          "title": "2. Bölüm: 6 Efsanevi Küre (Orbs), Ramia ve Baramos",
+          "steps": [
+            {
+              "id": "dq3-5",
+              "text": "Dharma Tapınağı (Alltrades Abbey) kuzeyindeki Garuna Kulesi'nden ZEN KİTABI'nı (Words of Wisdom) al ve 20. seviyede bir karakterini BİLGİN (Sage - hem iyileştirme hem saldırı büyüleri!) yap!",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "dq3-6",
+              "text": "6 KÜRE'Yİ TOPLA: 1) Kırmızı Küre (Korsan İni), 2) Mavi Küre (Gaia Göbeği - tek kişiyle gir!), 3) Sarı Küre (Tüccar Kasabası kur ve büyüt!), 4) Yeşil Küre (Tedon hapishanesi - gece git!), 5) Mor Küre (Jipang - Orochi'yi 2 kez yen!), 6) Gümüş Küre (Necrogond Tapınağı).",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "dq3-7",
+              "text": "6 Küre'yi güneydeki Buz Tapınağı'na koy -> Efsanevi Kuş RAMIA doğar! Artık dağların üzerinden uçabilirsin.",
+              "tag": ""
+            },
+            {
+              "id": "dq3-8",
+              "text": "Baramos Kalesi: BIKILL (Oomph) + SAP + HEALUS kullanarak BARAMOS'u yen! Zafer kutlaması sırasında yer yarılır ve ZOMA konuşur!",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "dq3-c3",
+          "title": "3. Bölüm: Karanlık Dünya Alefgard, Erdrick Seti ve Final Zoma",
+          "steps": [
+            {
+              "id": "dq3-9",
+              "text": "Giacomo çukurundan Alefgard'a (1. oyunun karanlık dünyası) in! Güneş Taşı (Tantegel), Yağmur Asası (Kuzey Tapınağı) ve Kutsal Muska'yı bulup Gökkuşağı Damlası'nı (Rainbow Drop) yap.",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "dq3-10",
+              "text": "KRİTİK EŞYALAR: Rimuldar ve Kol'da Kılıç Ustası'na Orichalcum vererek KRAL KILICI'nı (Sword of Kings) dövdür! Ayrıca Ejderha Kraliçesi'nden aldığın IŞIK KÜRESİ (Sphere of Light) mutlaka yanında olsun!",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "dq3-11",
+              "text": "FİNAL BOSS – ZOMA: Savaşa başlar başlamaz ilk turda IŞIK KÜRESİ'ni (Sphere of Light) kullan — Zoma'nın karanlık kalkanını kırar! (Kullanmazsan neredeyse ölümsüzdür!) Ardından Bikill + HealAll/Healus ile yen ve 'Erdrick' unvanını kazan!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "dq3-map-1",
+          "name": "DQ3 Üst Dünya (6 Küre) & Alefgard (Zoma) Haritası",
+          "theme": "ocean",
+          "width": 1200,
+          "height": 720,
+          "subtitle": "3 Anahtar → 6 Küre → Ramia Uçuşu → Baramos → Karanlık Alefgard & Zoma",
+          "layers": [
+            {
+              "kind": "island",
+              "points": "45,70 540,65 530,340 55,340",
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "ÜST DÜNYA: ALIAHAN, PORTOGA & PİRAMİT",
+              "lx": 75,
+              "ly": 105
+            },
+            {
+              "kind": "island",
+              "points": "600,70 1150,70 1140,340 600,340",
+              "fill": "#1e3a8a",
+              "stroke": "#38bdf8",
+              "label": "DOĞU: DHARMA, JIPANG & BARAMOS KALESİ",
+              "lx": 630,
+              "ly": 105
+            },
+            {
+              "kind": "island",
+              "points": "160,410 1040,410 1080,655 120,655",
+              "fill": "#3b0764",
+              "stroke": "#f43f5e",
+              "label": "KARANLIK DÜNYA: ALEFGARD (TANTEGEL, ERDRICK SETİ & ZOMA)",
+              "lx": 215,
+              "ly": 450
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 180 230 L 420 230 L 740 215 L 1015 245 L 1015 535 L 330 535",
+              "color": "#facc15",
+              "dashed": true
+            }
+          ],
+          "pins": [
+            {
+              "id": "dq3-p1",
+              "x": 180,
+              "y": 230,
+              "type": "start",
+              "name": "Aliahan & Hırsız Anahtarı",
+              "desc": "Partini kur, 1. anahtarı al.",
+              "stepId": "dq3-1"
+            },
+            {
+              "id": "dq3-p2",
+              "x": 420,
+              "y": 230,
+              "type": "item",
+              "name": "Piramit (Büyülü Anahtar) & Portoga (Gemi)",
+              "desc": "Açık denize açılmanı sağlayan dönüm noktası.",
+              "stepId": "dq3-3"
+            },
+            {
+              "id": "dq3-p3",
+              "x": 740,
+              "y": 215,
+              "type": "secret",
+              "name": "Dharma Tapınağı (Bilgin / Sage Terfisi)",
+              "desc": "Garuna Kulesi'nden Zen Kitabı alıp Bilgin aç!",
+              "stepId": "dq3-5"
+            },
+            {
+              "id": "dq3-p4",
+              "x": 1015,
+              "y": 245,
+              "type": "boss",
+              "name": "Baramos Kalesi (Ramia ile Uç)",
+              "desc": "6 Küre ile Ramia'yı uyandırıp Baramos'u yen.",
+              "stepId": "dq3-8"
+            },
+            {
+              "id": "dq3-p5",
+              "x": 760,
+              "y": 540,
+              "type": "item",
+              "name": "Alefgard: Kral Kılıcı & Işık Küresi",
+              "desc": "Orichalcum ile Kral Kılıcı'nı dövdür.",
+              "stepId": "dq3-10"
+            },
+            {
+              "id": "dq3-p6",
+              "x": 330,
+              "y": 540,
+              "type": "boss",
+              "name": "Zoma'nın Kalesi (Gerçek Final)",
+              "desc": "1. turda IŞIK KÜRESİ kullanmadan vurma!",
+              "stepId": "dq3-11"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Baramos (1. Büyük Boss)",
+          "hp": "~900 HP",
+          "weakness": "STOPSPELL (Fizzle) + BIKILL + SAP",
+          "pattern": "Explodet, Blazemost ve her tur HP yenileme!",
+          "strategy": "İlk turda Stopspell tutturursan büyü atamaz; Bikill basılmış Kahraman ve Savaşçı ile hızlıca indir."
+        },
+        {
+          "name": "Zoma (Gerçek Final Boss)",
+          "hp": "~1023 HP (Kalkan kırılınca)",
+          "weakness": "Işık Küresi (Sphere of Light) + HEALUS",
+          "pattern": "Buz fırtınası ve tüm buff'ları silen Freezing Wave (Disruptive Wave)!",
+          "strategy": "1. turda Kahraman mutlaka IŞIK KÜRESİ'ni kullansın! Sonra Bilgin ve Rahip sürekli HealUs/HealAll yaparken Kahraman + Savaşçı saldırıya geçsin."
+        }
+      ],
+      "items": [
+        {
+          "name": "Zen Kitabı (Words of Wisdom)",
+          "location": "Garuna Kulesi (Dharma kuzeyi)",
+          "effect": "20+ seviyedeki bir karakteri tüm büyüleri bilen Bilgin (Sage) sınıfına çevirir."
+        },
+        {
+          "name": "Işık Küresi (Sphere of Light)",
+          "location": "Ejderha Kraliçesi Kalesi (Üst Dünya)",
+          "effect": "Final bossu Zoma'nın karanlık zırhını kıran zorunlu eşya!"
+        },
+        {
+          "name": "Kral Kılıcı (Sword of Kings)",
+          "location": "Kol Kasabası (Orichalcum satıp geri al)",
+          "effect": "Kahraman'ın en güçlü efsanevi kılıcı."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "Bedava Bilgin (Sage) Taktiği (Zen Kitapsız!)",
+          "code": "Başlangıçta takıma 1 Soytarı (Goof-Off) al -> 20. seviyeye çıkar -> Dharma'da Bilgin yap",
+          "desc": "Soytarı sınıfı 20. seviyede Zen Kitabı harcamadan doğrudan Bilgin olabilen tek sınıftır!"
+        },
+        {
+          "title": "Metal Slime / Metal Babble Hızlı XP Kasma",
+          "code": "Garuna Kulesi (Metal Slime) veya Rimuldar çevresi (Metal Babble) -> Zehirli İğne (Poison Needle) kullan",
+          "desc": "Zehirli İğne her zaman en az 1 hasar vurur ve anında öldürme şansı vardır; tek Metal Babble 10.000+ XP verir!"
+        }
+      ]
+    },
+    {
+      "id": "rivercityransom-1989",
+      "title": "River City Ransom",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "NES",
+      "consoleColor": "#ea580c",
+      "developer": "Technōs Japan",
+      "genre": "Beat 'em up / Aksiyon RPG",
+      "playtime": "2 - 4 Saat",
+      "difficulty": "3/5",
+      "summary": "Alex ve Ryan ile River City sokaklarında yemek yiyip dövüş kitapları okuyarak güçlen, çete liderlerini devir ve Cyndi'yi Slick'ten kurtar.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/River%20City%20Ransom%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/River%20City%20Ransom%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/River%20City%20Ransom%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Street%20Gangs%20%28Europe%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Street%20Gangs%20%28Europe%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Street%20Gangs%20%28Europe%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "River City Ransom NES full walkthrough best stats books",
+        "vgmaps": "https://www.vgmaps.com/Atlas/NES/index.htm#RiverCityRansom",
+        "strategyWiki": "https://strategywiki.org/wiki/River_City_Ransom",
+        "hltb": "https://howlongtobeat.com/?q=River%20City%20Ransom"
+      },
+      "quickTips": [
+        "OYUNU KIRAN 2 DÖVÜŞ KİTABI: İlk alışveriş merkezindeki (Grotto/Flatiron) kitapçıdan mutlaka STONE HANDS (Taş Eller - süper hızlı yumruk!) ve DRAGON FEET (Ejderha Ayakları - süper hızlı tekme!) kitaplarını al ve envanterden OKU!",
+        "Yemek ve sauna sadece can doldurmaz, KALICI OLARAK istatistiklerini (Punch, Kick, Agility, Max Power) yükseltir! En iyi fiyat/performans: Suşi (Sushi) ve Waffle!",
+        "GİZLİ MERLİN DÜKKANI: İkinci tüneldeki (Underpass) gizli kapıdan girip sadece orada satılan Texas Boots ve Zeus's Wand eşyalarını alabilirsin!"
+      ],
+      "chapters": [
+        {
+          "id": "rcr-c1",
+          "title": "1. Bölüm: İlk Alışveriş Merkezi, Kitaplar ve İlk 4 Çete Lideri",
+          "steps": [
+            {
+              "id": "rcr-1",
+              "text": "Grotto Mall'a kadar çetelerden para (coin) topla. Kitapçıdan STONE HANDS (19.95$) ve DRAGON FEET (19.95$) kitaplarını al! Envanterden (Items -> Use) okumayı unutma!",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "rcr-2",
+              "text": "Boss 1 (Moose - Depo) ve Boss 2 (Rocko - Köprü): Stone Hands ile seri yumruk yağdırıp çöp tenekesi veya zincir fırlatarak saniyeler içinde indir.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rcr-3",
+              "text": "Flatiron Mall: Sauna'ya girip canını fulle, spor ayakkabısı (Karma Jolt / Acro Circus) ve bolca Suşi yiyerek Punch/Kick değerini 60+ yap.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "rcr-4",
+              "text": "Boss 3 (Blade - Fabrika) ve Boss 4 (Turk - Park): Çeteler kalabalıklaşınca yerden taş veya demir boru alıp fırlat.",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "rcr-c2",
+          "title": "2. Bölüm: İkiz Ejderhalar (Randy & Andy) ve River City Lisesi (Slick)",
+          "steps": [
+            {
+              "id": "rcr-5",
+              "text": "Gizli Dükkan (Tünel): Fabrika sonrasındaki uzun tünelin ortasında duvarın önünde [UP] basarak GİZLİ MERLİN DÜKKANI'na gir! Buradaki Texas Boots hızını maksimuma çıkarır!",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "rcr-6",
+              "text": "Boss 5 (Mojo - Depo) ve Boss 6 (Thor - Park Sonu): Thor çok sert vurur; koşup uçan tekme veya Acro Circus + Dragon Feet ile yere ser.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rcr-7",
+              "text": "River City Lisesi Kapısı – İKİZLER (Randy & Andy): Oyunun en ünlü bossları (Double Dragon göndermesi!). İkisini aynı anda karşına alma; birini köşeye itip Dragon Feet + Stone Hands ile bitir!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "rcr-8",
+              "text": "Lise Çatısı – FİNAL BOSS SLICK: Önce Slick'in korumasını (Ivan) indir. Slick çok hızlı kaçar ve zıplayarak tekme atar; koşup önüne keserek Stone Hands yağdır, yenince Cyndi'yi kurtarırsın!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "rcr-map-1",
+          "name": "River City Sokakları, Alışveriş Merkezleri & Lise Haritası",
+          "theme": "overworld",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "Grotto Mall (Kitapçı!) → Köprü → Flatiron Mall → Gizli Tünel Dükkanı → River City Lisesi",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 140,
+              "w": 250,
+              "h": 420,
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "1. GROTTO MALL & DEPO"
+            },
+            {
+              "kind": "room",
+              "x": 330,
+              "y": 140,
+              "w": 250,
+              "h": 420,
+              "fill": "#1e3a8a",
+              "stroke": "#38bdf8",
+              "label": "2. KÖPRÜ & FLATIRON MALL"
+            },
+            {
+              "kind": "room",
+              "x": 615,
+              "y": 140,
+              "w": 250,
+              "h": 420,
+              "fill": "#3b2314",
+              "stroke": "#f59e0b",
+              "label": "3. TÜNEL (GİZLİ DÜKKAN) & PARK"
+            },
+            {
+              "kind": "room",
+              "x": 900,
+              "y": 140,
+              "w": 255,
+              "h": 420,
+              "fill": "#450a0a",
+              "stroke": "#ef4444",
+              "label": "4. RIVER CITY LİSESİ (FİNAL)"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 120 370 L 455 370 L 740 370 L 1030 370",
+              "color": "#fb923c",
+              "dashed": false
+            }
+          ],
+          "pins": [
+            {
+              "id": "rcr-p1",
+              "x": 120,
+              "y": 370,
+              "type": "start",
+              "name": "Başlangıç & Grotto Kitapçısı",
+              "desc": "Stone Hands + Dragon Feet kitaplarını ilk iş buradan al!",
+              "stepId": "rcr-1"
+            },
+            {
+              "id": "rcr-p2",
+              "x": 455,
+              "y": 370,
+              "type": "item",
+              "name": "Flatiron Mall (Sauna & Suşi)",
+              "desc": "Punch, Kick ve Max Power değerlerini kalıcı yükselt.",
+              "stepId": "rcr-3"
+            },
+            {
+              "id": "rcr-p3",
+              "x": 690,
+              "y": 290,
+              "type": "secret",
+              "name": "Gizli Merlin Dükkanı (Tünel)",
+              "desc": "Tünelin ortasında duvarda [UP] bas -> Texas Boots al!",
+              "stepId": "rcr-5"
+            },
+            {
+              "id": "rcr-p4",
+              "x": 965,
+              "y": 370,
+              "type": "boss",
+              "name": "Lise Kapısı: Randy & Andy (İkizler)",
+              "desc": "Double Dragon kardeşleri tek tek köşeye sıkıştır.",
+              "stepId": "rcr-7"
+            },
+            {
+              "id": "rcr-p5",
+              "x": 1085,
+              "y": 370,
+              "type": "boss",
+              "name": "Lise Çatısı: Slick (Final)",
+              "desc": "Slick'i indirip Cyndi'yi kurtar!",
+              "stepId": "rcr-8"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Randy & Andy (İkiz Ejderhalar)",
+          "hp": "Yüksek (x2)",
+          "weakness": "Dragon Feet + Stone Hands",
+          "pattern": "Aynı anda iki yandan sarıp ağır tekme kombosu yaparlar.",
+          "strategy": "Ekranda sürekli koşarak birini diğerinden ayır; yere düşeni kalkarken hemen tekrar kombola."
+        },
+        {
+          "name": "Slick (Final Boss)",
+          "hp": "Çok Yüksek",
+          "weakness": "Hızlı Koşu + Stone Hands",
+          "pattern": "Çok hızlı hareket eder, zıplayarak tekme atar ve korunur.",
+          "strategy": "Punch/Kick istatistiklerin 80+ olsun. Yanındaki korumayı temizleyip Slick yere inerken seri yumrukla bitir."
+        }
+      ],
+      "items": [
+        {
+          "name": "Stone Hands & Dragon Feet",
+          "location": "Grotto Mall Kitapçı (19.95$)",
+          "effect": "Yumruk ve tekmeleri makinalı tüfek hızına çıkarır!"
+        },
+        {
+          "name": "Texas Boots",
+          "location": "Gizli Merlin Dükkanı (Tünel)",
+          "effect": "Koşu ve zıplama hızını maksimuma taşır."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "Full İstatistik + 999.99$ + Tüm Kitaplar Şifresi!",
+          "code": "Şifre ekranında: W3111 11111 11111 11111 11111 11111 (veya Merlin Dükkanı + Acro Circus kombosu)",
+          "desc": "Ayrıca lise öncesi tüneldeki Gizli Merlin Dükkanı'ndan 'Secret Book' alarak görünmez süper kombolar açabilirsin!"
+        }
+      ]
+    },
+    {
+      "id": "mother1-1989",
+      "title": "EarthBound Beginnings (Mother)",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "NES",
+      "consoleColor": "#e11d48",
+      "developer": "Ape / Pax Softnica (Shigesato Itoi)",
+      "genre": "Modern JRPG",
+      "playtime": "18 - 25 Saat",
+      "difficulty": "4/5",
+      "summary": "Psişik güçlere sahip Ninten ve arkadaşlarıyla 8 gizli Melodiyi toplayıp uzaylı Giegue'nin (Giygas) istilasını sevgi dolu bir ninniyle durdur.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Earth%20Bound%20%28USA%29%20%28Proto%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Earth%20Bound%20%28USA%29%20%28Proto%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Earth%20Bound%20%28USA%29%20%28Proto%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Mother%20%28Japan%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Mother%20%28Japan%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Mother%20%28Japan%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "EarthBound Beginnings Mother 1 NES full walkthrough all 8 melodies",
+        "vgmaps": "https://www.vgmaps.com/Atlas/NES/index.htm#EarthBoundZero",
+        "strategyWiki": "https://strategywiki.org/wiki/EarthBound_Beginnings",
+        "hltb": "https://howlongtobeat.com/?q=EarthBound%20Beginnings"
+      },
+      "quickTips": [
+        "OYUNUN TEK ANA HEDEFİ – 8 MELODİ: Kraliçe Mary'nin hafızasını geri getirmek ve final bossu Giegue'yi yenmek için dünyaya dağılmış 8 Melodinin tamamını toplamak ZORUNLUDUR!",
+        "FRANKLIN ROZETİ (Franklin Badge) HAYAT KURTARIR: Başlangıçta Pippi'yi kurtardıktan sonra (veya Duncan fabrikasında) aldığın Franklin Badge'i envanterinde taşı; PK Beam (anında ölüm ışını) saldırılarını düşmana geri yansıtır!",
+        "Mt. Itoi (Son Dağ) çok zordur: Eve robotu takıma katıldığında düşmanları onun yardımıyla kolayca temizleyip hızla seviye kas!"
+      ],
+      "chapters": [
+        {
+          "id": "eb0-c1",
+          "title": "1. Bölüm: Podunk, Magicant ve İlk 4 Melodi",
+          "steps": [
+            {
+              "id": "eb0-1",
+              "text": "1. MELODİ (Ninten'in Evi): Evdeki oyuncak bebeği (Doll) incele, içindeki müzik kutusu 1. Melodiyi çalar! Bodrumdan Büyükbaba'nın Günlüğü'nü al.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "eb0-2",
+              "text": "Podunk & Hayvanat Bahçesi: Mezarlıktan Pippi'yi kurtar (Franklin Badge al!). 2. MELODİ: Hayvanat bahçesinde Starman Jr.'ı yenip Şarkı Söyleyen Kanarya'yı (Canary Village) annesine götürerek 2. Melodiyi öğren.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "eb0-3",
+              "text": "Magicant Diyarı: 3. MELODİ: Hayvanat bahçesindeki Şarkı Söyleyen Maymun'u dinle -> Magicant'taki Unutulmuş Adam'ı geçip Akik Kanca (Onyx Hook - Magicant'a anında ışınlar!) al!",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "eb0-4",
+              "text": "Merrysville & Lloyd: Okul çatısında LLOYD'u partiye kat! 4. MELODİ: Perili Köşk'teki (Rosemary House) piyanonun tuşlarına basarak 4. Melodiyi öğren!",
+              "tag": "İPUCU"
+            }
+          ]
+        },
+        {
+          "id": "eb0-c2",
+          "title": "2. Bölüm: Snowman (Ana), Çöl ve Son 4 Melodi (5–8)",
+          "steps": [
+            {
+              "id": "eb0-5",
+              "text": "Snowman Kasabası: Şapkayı teslim ederek güçlü psişik büyücü ANA'yı partiye kat! 5. MELODİ: Spookane/Snowman yakınındaki Şarkı Söyleyen Kaktüs'ü (Yucca Çölü) incele!",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "eb0-6",
+              "text": "Ellay & Teddy: 6. MELODİ: Youngtown'daki (Easter) bebekle Telepati (Telepathy) kullan! Ardından Ellay'deki Live House'da TEDDY ile dövüşüp onu partiye kat (Lloyd yerini Teddy'ye bırakır).",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "eb0-7",
+              "text": "Mt. Itoi & EVE: 7. MELODİ: Mt. Itoi zirvesindeki dev Ejderha'yı (Dragon - uykudan uyandırıp yen!) geçerek 7. Melodiyi al. Gölün dibinden güçlü robot EVE'i çıkar!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "eb0-8",
+              "text": "8. MELODİ & FİNAL BOSS GIEGUE: R7038XX robotu EVE'i yok ettiğinde 8. MELODİ'yi EVE'in kalıntılarından öğren! Magicant'a dönüp Kraliçe Mary'ye şarkıyı söyle -> Zirvede GIEGUE ile yüzleş! Ona normal saldırı işlemez: 3 karakterle sürekli SAVUNMA + İYİLEŞME (LifeUp/Shield) yap ve konuşması bitince 'SING' (Şarkı Söyle) komutunu kullanarak Giegue'yi yen!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "eb0-map-1",
+          "name": "Mother / EarthBound Beginnings 8 Melodi & Mt. Itoi Haritası",
+          "theme": "overworld",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "Podunk → Magicant → Merrysville → Snowman → Çöl → Ellay → Mt. Itoi (Giegue Finali)",
+          "layers": [
+            {
+              "kind": "island",
+              "points": "45,85 370,85 380,350 55,350",
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "PODUNK & HAYVANAT BAHÇESİ (M1–M3)",
+              "lx": 65,
+              "ly": 120
+            },
+            {
+              "kind": "island",
+              "points": "420,85 780,85 790,350 415,350",
+              "fill": "#1e3a8a",
+              "stroke": "#38bdf8",
+              "label": "MERRYSVILLE & SNOWMAN (M4–M5)",
+              "lx": 445,
+              "ly": 120
+            },
+            {
+              "kind": "island",
+              "points": "45,400 580,400 570,645 55,645",
+              "fill": "#78350f",
+              "stroke": "#f59e0b",
+              "label": "YUCCA ÇÖLÜ, YOUNGTOWN & ELLAY (M6)",
+              "lx": 75,
+              "ly": 440
+            },
+            {
+              "kind": "island",
+              "points": "635,390 1150,390 1140,645 625,645",
+              "fill": "#450a0a",
+              "stroke": "#f43f5e",
+              "label": "MT. ITOI ZİRVESİ: EVE & GIEGUE (M7–M8)",
+              "lx": 665,
+              "ly": 430
+            },
+            {
+              "kind": "planet",
+              "cx": 990,
+              "cy": 195,
+              "r": 110,
+              "fill": "#581c87",
+              "stroke": "#e879f9",
+              "label": "MAGICANT (KRALİÇE MARY)"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 185 235 L 590 235 L 300 530 L 890 530 M 590 235 L 885 195",
+              "color": "#f472b6",
+              "dashed": true
+            }
+          ],
+          "pins": [
+            {
+              "id": "eb0-p1",
+              "x": 185,
+              "y": 235,
+              "type": "start",
+              "name": "Podunk (M1 Bebek & M2 Kanarya)",
+              "desc": "Pippi'yi kurtar ve Franklin Badge'i mutlaka al!",
+              "stepId": "eb0-1"
+            },
+            {
+              "id": "eb0-p2",
+              "x": 990,
+              "y": 195,
+              "type": "secret",
+              "name": "Magicant & Kraliçe Mary",
+              "desc": "8 Melodiyi tamamladığında son sırrı burada çözersin.",
+              "stepId": "eb0-3"
+            },
+            {
+              "id": "eb0-p3",
+              "x": 590,
+              "y": 235,
+              "type": "item",
+              "name": "Merrysville (Lloyd) & Snowman (Ana)",
+              "desc": "Perili Köşk piyanosundan 4. Melodiyi öğren.",
+              "stepId": "eb0-4"
+            },
+            {
+              "id": "eb0-p4",
+              "x": 300,
+              "y": 530,
+              "type": "item",
+              "name": "Çöl Kaktüsü (M5) & Youngtown (M6)",
+              "desc": "Bebekle Telepati kurarak 6. Melodiyi al.",
+              "stepId": "eb0-6"
+            },
+            {
+              "id": "eb0-p5",
+              "x": 890,
+              "y": 530,
+              "type": "boss",
+              "name": "Mt. Itoi: Ejderha (M7), EVE (M8) & Giegue",
+              "desc": "Giegue'ye saldırı işlemez — sadece SING (Şarkı Söyle) ile yen!",
+              "stepId": "eb0-8"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Mt. Itoi Ejderhası (7. Melodi)",
+          "hp": "650 HP",
+          "weakness": "PK Freeze Gamma + Fiziksel Saldırı",
+          "pattern": "Çok güçlü alev ve fiziksel darbeler vurur.",
+          "strategy": "Ana ile PK Freeze Gamma at (canını kritik düşürür!), Ninten ile Shield Beta ve LifeUp kullan."
+        },
+        {
+          "name": "Giegue / Giygas (Final Boss)",
+          "hp": "Saldırı İşlemez!",
+          "weakness": "SING (8 Melodi Ninnisi)",
+          "pattern": "Anlaşılmaz psişik saldırılar yapar.",
+          "strategy": "Hiç saldırma! İlk turlarda konuşmasını bitirene kadar Shield + LifeUp ile hayatta kal. Sonra herkesle arka arkaya SING komutunu seçerek zaferi kazan!"
+        }
+      ],
+      "items": [
+        {
+          "name": "Franklin Badge",
+          "location": "Pippi (Podunk) & Duncan Fabrikası",
+          "effect": "Ölümcül PK Beam ışınlarını düşmana geri yansıtır!"
+        },
+        {
+          "name": "Onyx Hook (Akik Kanca)",
+          "location": "Magicant",
+          "effect": "Dünyanın her yerinden tek tıkla Magicant'a (ücretsiz şifa!) ışınlar."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "Oyunu Kolaylaştıran 'Easy Ring' / Çift Franklin Badge",
+          "code": "Hem Pippi'den hem Duncan Fabrikası'ndan Franklin Badge al (Ninten + Ana'ya ver!)",
+          "desc": "İki karakterde birden Franklin Badge olması Mt. Itoi'deki Starman robotlarını kendi lazerleriyle anında öldürmeni sağlar!"
+        }
+      ]
+    },
+    {
+      "id": "tetris-1989",
+      "title": "Tetris",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "Game Boy",
+      "consoleColor": "#65a30d",
+      "developer": "Nintendo R&D1 (Alexey Pajitnov)",
+      "genre": "Bulmaca / Arcade",
+      "playtime": "Sonsuz (A-Type & B-Type)",
+      "difficulty": "3/5",
+      "summary": "Game Boy'u efsaneleştiren düşen blok bulmacasında 4'lü Tetris kombolarıyla 100.000+ puan yap ve gizli uzay mekiği bitişlerini aç.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20%28World%29%20%28Rev%201%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Titles/Tetris%20%28World%29%20%28Rev%201%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Tetris%20%28World%29%20%28Rev%201%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20%28World%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Titles/Tetris%20%28World%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Tetris%20%28World%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Tetris Game Boy high score strategy heart mode rocket endings",
+        "vgmaps": "https://www.vgmaps.com/Atlas/GB-GBC/index.htm#Tetris",
+        "strategyWiki": "https://strategywiki.org/wiki/Tetris_(Game_Boy)",
+        "hltb": "https://howlongtobeat.com/?q=Tetris%20Game%20Boy"
+      },
+      "quickTips": [
+        "SAĞ KUYU (WELL) STRATEJİSİ: En sağdaki 1 sütunu daima tamamen BOŞ bırak! Diğer 9 sütunu pürüzsüz düz ör ve uzun çubuk (I-Parçası) geldiğinde sağ kuyuya indirip tek hamlede 4 satır (TETRIS) patlat!",
+        "PUAN ÇARPANI KURALI: Seviye 9'da 1 satır silmek 400 puan verirken, aynı seviyede 4 satır (Tetris) silmek tam 12.000 puan verir! Yüksek skor için asla tekli satır silmeye alışma.",
+        "DAS (Gecikmeli Otomatik Kaydırma): Game Boy Tetris'te parçayı sağa/sola taşırken yön tuşunu önceden basılı tutarsan (DAS şarjı) üst seviyelerde (Level 15+) parçalar kenarlara çok daha hızlı kayar."
+      ],
+      "chapters": [
+        {
+          "id": "tet-c1",
+          "title": "A-Type Modu: 100.000+ Puan ve Gizli Roket Fırlatma Sırları",
+          "steps": [
+            {
+              "id": "tet-1",
+              "text": "Başlangıç Seviyesi Seçimi: Maksimum puan için Seviye 9'dan başla! Her 10 satırda bir seviye artar (9. seviyeden başlayınca ilk seviye atlaması 100 satırda olur).",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "tet-2",
+              "text": "Düz Yüzey (Flat Stacking) Kuralı: Kuleyi dik yükseltme; S ve Z (zikzak) parçaları için her zaman basamaklı alanlar bırak ve delik kapatmaktan kesinlikle kaçın.",
+              "tag": ""
+            },
+            {
+              "id": "tet-3",
+              "text": "GİZLİ ROKET BİTİŞLERİ (A-Type): Oyun bittiğinde skoruna göre özel roket animasyonu açılır: 100.000 Puan = Küçük Roket, 150.000 Puan = Orta Roket, 200.000+ Puan = DEV UZAY MEKİĞİ (Buran Shuttle)!",
+              "tag": "GİZLİ"
+            }
+          ]
+        },
+        {
+          "id": "tet-c2",
+          "title": "B-Type Modu (25 Satır) ve Level 9 – High 5 En İyi Kutlama",
+          "steps": [
+            {
+              "id": "tet-4",
+              "text": "B-Type Modu: 25 satırı temizleyip oyunu bitirme modudur. High 0'dan High 5'e kadar başlangıç enkaz yüksekliğini seçebilirsin.",
+              "tag": ""
+            },
+            {
+              "id": "tet-5",
+              "text": "High 5 Stratejisi: Enkazın üstündeki en üst deliğe odaklan! İlk 5-6 hamlede hızlı tekli/ikili satırlarla enkazı alçalt, alan açılınca rahatla.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "tet-6",
+              "text": "EN İYİ KUTLAMA ANİMASYONU: Level 9 + High 5 ayarında 25 satırı bitirirsen tüm Rus dansçılar + orkestra + DEV UZAY MEKİĞİ aynı anda fırlar!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "tet-map-1",
+          "name": "Tetris 10x18 Oyun Alanı: Sağ Kuyu & Puanlama Şeması",
+          "theme": "scifi",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "9 Sütun Düz Örme + 10. Sütun Tetris Kuyusu • 200.000 Puan = Dev Uzay Mekiği",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 110,
+              "y": 55,
+              "w": 430,
+              "h": 590,
+              "fill": "#14532d",
+              "stroke": "#84cc16",
+              "label": "SÜTUN 1–9: DÜZ ÖRME ALANI (DELİKSİZ)"
+            },
+            {
+              "kind": "room",
+              "x": 555,
+              "y": 55,
+              "w": 115,
+              "h": 590,
+              "fill": "#450a0a",
+              "stroke": "#facc15",
+              "label": "10: KUYU"
+            },
+            {
+              "kind": "room",
+              "x": 725,
+              "y": 55,
+              "w": 420,
+              "h": 270,
+              "fill": "#1e293b",
+              "stroke": "#38bdf8",
+              "label": "A-TYPE ROKET ÖDÜLLERİ"
+            },
+            {
+              "kind": "room",
+              "x": 725,
+              "y": 365,
+              "w": 420,
+              "h": 280,
+              "fill": "#3b0764",
+              "stroke": "#c084fc",
+              "label": "KALP MODU (HARD MODE) & B-TYPE"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 612 110 L 612 580",
+              "color": "#facc15",
+              "dashed": true
+            }
+          ],
+          "pins": [
+            {
+              "id": "tet-p1",
+              "x": 325,
+              "y": 460,
+              "type": "start",
+              "name": "Düz Yığın (Flat Stack) Bölgesi",
+              "desc": "İlk 9 sütunu delik bırakmadan yatay ve dengeli ör.",
+              "stepId": "tet-2"
+            },
+            {
+              "id": "tet-p2",
+              "x": 612,
+              "y": 460,
+              "type": "item",
+              "name": "10. Sütun: Tetris Kuyusu",
+              "desc": "Uzun I-çubuğunu sadece buraya bırakıp 4 satırı tek seferde sil!",
+              "stepId": "tet-1"
+            },
+            {
+              "id": "tet-p3",
+              "x": 935,
+              "y": 195,
+              "type": "secret",
+              "name": "200.000 Puan: Dev Uzay Mekiği",
+              "desc": "100k Küçük, 150k Orta, 200k+ Dev Uzay Mekiği fırlatır!",
+              "stepId": "tet-3"
+            },
+            {
+              "id": "tet-p4",
+              "x": 935,
+              "y": 510,
+              "type": "boss",
+              "name": "B-Type Level 9 / High 5 Finali",
+              "desc": "En zor modda 25 satırı temizleyip tam orkestra finalini aç!",
+              "stepId": "tet-6"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Level 20+ (Hız Duvarı)",
+          "hp": "Maksimum Hız",
+          "weakness": "DAS Ön-Şarj & Alçak Yığın",
+          "pattern": "Parçalar neredeyse anında zemine düşer.",
+          "strategy": "Yığını 4-5 satırın altında tut, parçalar doğmadan yön tuşuna basılı tutarak kaydırma hızını koru."
+        }
+      ],
+      "items": [
+        {
+          "name": "I-Parçası (Uzun Çubuk)",
+          "location": "Rastgele (Next penceresini takip et)",
+          "effect": "Tek hamlede 4 satır (TETRIS) patlatarak en yüksek puanı verir."
+        },
+        {
+          "name": "3 İkonik Müzik (A / B / C Type)",
+          "location": "Menü ekranı",
+          "effect": "A-Type (Korobeiniki) oyun tarihinin en tanınan melodisidir."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "GİZLİ KALP MODU (Heart Mode – Seviye 10–19 Başlangıç!)",
+          "code": "Başlık ekranında [DOWN] basılı tut + [START]",
+          "desc": "Seviye seçiminde rakamların yanında KALP simgesi çıkar! 0–9 arası seviyeler artık 10–19 hızında (Süper Zor Mod) başlar!"
+        }
+      ]
+    },
+    {
+      "id": "fflegend-1989",
+      "title": "The Final Fantasy Legend",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "Game Boy",
+      "consoleColor": "#16a34a",
+      "developer": "Square (Akitoshi Kawazu)",
+      "genre": "JRPG (SaGa Serisi 1)",
+      "playtime": "10 - 15 Saat",
+      "difficulty": "4/5",
+      "summary": "Game Boy'un ilk büyük RPG'sinde İnsan, Mutant ve Canavar sınıflarından oluşan 4 kişilik ekiple Cennet Kulesi'nin 4 dünyasını tırmanıp Yaratıcı'ya ulaş.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Final%20Fantasy%20Legend%2C%20The%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Titles/Final%20Fantasy%20Legend%2C%20The%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Final%20Fantasy%20Legend%2C%20The%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Makai%20Toushi%20Sa-Ga%20%28Japan%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Titles/Makai%20Toushi%20Sa-Ga%20%28Japan%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Makai%20Toushi%20Sa-Ga%20%28Japan%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Final Fantasy Legend 1 Game Boy full walkthrough chainsaw creator",
+        "vgmaps": "https://www.vgmaps.com/Atlas/GB-GBC/index.htm#FinalFantasyLegend",
+        "strategyWiki": "https://strategywiki.org/wiki/The_Final_Fantasy_Legend",
+        "hltb": "https://howlongtobeat.com/?q=The%20Final%20Fantasy%20Legend"
+      },
+      "quickTips": [
+        "EN İYİ BAŞLANGIÇ PARTİSİ: 2 İnsan (Human - parayla aldığın Strong/Agility iksirleriyle sınırsız güçlenir!) + 2 Mutant (savaş sonrası rastgele istatistik ve bedava büyü kazanır!). Canavar (Monster) sınıfı et yiyerek dönüşür ama dengelemesi daha zordur.",
+        "İNSAN SINIFI KURALI: İnsanlar dövüşerek seviye ATLAMAZ! Şehir dükkanlarından HP200, STR (Strong) ve AGI (Agility) iksirleri satın alıp içirerek onları tanrısal güce çıkarırsın!",
+        "EFSANEVİ TESTERE (SAW) SIRRI: Oyunun son kulesindeki 16. kat dükkanından mutlaka TESTERE (Saw) satın al! Eğer karakterinin STR gücü yüksekse, oyunun final bossu YARATICI'yı (Creator) TEK VURUŞTA öldürür!"
+      ],
+      "chapters": [
+        {
+          "id": "ffl-c1",
+          "title": "1. & 2. Dünya: Kıta Dünyası (Gen-bu) ve Okyanus Dünyası (Sei-ryu)",
+          "steps": [
+            {
+              "id": "ffl-1",
+              "text": "Başlangıç Şehri & 3 Kral: Kılıç, Kalkan ve Zırh Krallarının görevlerini tamamlayıp 3 küreyi birleştir -> KRAL KÜRESİ (King's Sphere) ile 1. Dünya kapısını aç! Boss GEN-BU'yu yen.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "ffl-2",
+              "text": "2. Dünya (Okyanus - 5. Kat): Mağaralardan Hava Tohumu (Airseed) alıp su altı sarayına in! İki parçalı Kristal Göz'ü birleştirip Boss SEI-RYU'yu yenerek 10. kata çık.",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "ffl-c2",
+          "title": "3. & 4. Dünya: Gökyüzü (Byak-ko), Harabe Şehir (Su-zaku) ve Final (Yaratıcı)",
+          "steps": [
+            {
+              "id": "ffl-3",
+              "text": "3. Dünya (Gökyüzü - 10. Kat): Uçan adalarda dolaş, hapisten kaç ve Boss BYAK-KO'yu indirip 16. kata çık.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "ffl-4",
+              "text": "4. Dünya (Harabe Şehir - 16. Kat): Ölümsüz takipçi SU-ZAKU seni sokaklarda kovalar! Metro tünellerinden geçip atom santralinden ROM ve Devre Kartı'nı bul -> Su-zaku'nun kalkanını bozup onu yen!",
+              "tag": "BOSS"
+            },
+            {
+              "id": "ffl-5",
+              "text": "KRİTİK HAZIRLIK (16. Kat & Son Tırmanış): Dükkanlardan TESTERE (Saw) ve Nükleer Bomba (Nuke) / Masamune / Glass Sword al! Kule tepesinde 4 eski bossun güçlenmiş halleriyle rövanş yap.",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "ffl-6",
+              "text": "FİNAL BOSS – YARATICI (THE CREATOR): Normal savaşta çok zorludur (Flare + her tur iyileşme). Ama İnsan karakterinin gücü (STR) yüksekse TESTERE (Saw) ile TEK HAMLEDE ikiye bölüp oyunu anında bitirebilirsin!",
+              "tag": "GİZLİ"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "ffl-map-1",
+          "name": "Cennet Kulesi (23 Kat & 4 Dünya) Tırmanış Haritası",
+          "theme": "castle",
+          "width": 1200,
+          "height": 720,
+          "subtitle": "1. Kat Kıta (Gen-bu) → 5. Kat Okyanus (Sei-ryu) → 10. Kat Gökyüzü (Byak-ko) → 16. Kat Harabe (Su-zaku) → 23. Kat Yaratıcı",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 60,
+              "y": 530,
+              "w": 510,
+              "h": 125,
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "KAT 1–4: KITA DÜNYASI (GEN-BU)"
+            },
+            {
+              "kind": "room",
+              "x": 620,
+              "y": 530,
+              "w": 510,
+              "h": 125,
+              "fill": "#0c4a6e",
+              "stroke": "#38bdf8",
+              "label": "KAT 5–9: OKYANUS DÜNYASI (SEI-RYU)"
+            },
+            {
+              "kind": "room",
+              "x": 60,
+              "y": 330,
+              "w": 510,
+              "h": 140,
+              "fill": "#1e3a8a",
+              "stroke": "#a78bfa",
+              "label": "KAT 10–15: GÖKYÜZÜ ADALARI (BYAK-KO)"
+            },
+            {
+              "kind": "room",
+              "x": 620,
+              "y": 330,
+              "w": 510,
+              "h": 140,
+              "fill": "#78350f",
+              "stroke": "#f59e0b",
+              "label": "KAT 16–20: HARABE ŞEHİR (SU-ZAKU & SAW!)"
+            },
+            {
+              "kind": "room",
+              "x": 260,
+              "y": 75,
+              "w": 680,
+              "h": 180,
+              "fill": "#450a0a",
+              "stroke": "#facc15",
+              "label": "KAT 21–23: CENNET KAPISI & YARATICI (FİNAL)"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 315 590 L 875 590 L 875 495 L 315 495 L 315 400 L 875 400 L 875 290 L 600 290 L 600 165",
+              "color": "#facc15",
+              "dashed": false
+            }
+          ],
+          "pins": [
+            {
+              "id": "ffl-p1",
+              "x": 160,
+              "y": 590,
+              "type": "start",
+              "name": "Başlangıç & 3 Kral",
+              "desc": "Kılıç, Kalkan ve Zırh kürelerini birleştir.",
+              "stepId": "ffl-1"
+            },
+            {
+              "id": "ffl-p2",
+              "x": 875,
+              "y": 590,
+              "type": "boss",
+              "name": "5. Kat: Okyanus (Sei-ryu)",
+              "desc": "Hava Tohumu ile su altı sarayına in.",
+              "stepId": "ffl-2"
+            },
+            {
+              "id": "ffl-p3",
+              "x": 315,
+              "y": 400,
+              "type": "boss",
+              "name": "10. Kat: Gökyüzü (Byak-ko)",
+              "desc": "Uçan adaların patronu.",
+              "stepId": "ffl-3"
+            },
+            {
+              "id": "ffl-p4",
+              "x": 875,
+              "y": 400,
+              "type": "secret",
+              "name": "16. Kat: Harabe Şehir & TESTERE (Saw)",
+              "desc": "Mutlaka Testere (Saw) satın al!",
+              "stepId": "ffl-5"
+            },
+            {
+              "id": "ffl-p5",
+              "x": 600,
+              "y": 165,
+              "type": "boss",
+              "name": "23. Kat: Yaratıcı (The Creator)",
+              "desc": "Testere (Saw) ile tek vuruşta kesilebilir!",
+              "stepId": "ffl-6"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Su-zaku (4. Dünya)",
+          "hp": "Ölümsüz (Bariyer Kırılana Dek)",
+          "weakness": "Erasing Device (Santral Parçaları)",
+          "pattern": "Harabe şehirde her yerde karşına çıkar.",
+          "strategy": "Başta kaç! Metro ve santralden parçaları birleştirip kalkanını kırdıktan sonra kolayca yen."
+        },
+        {
+          "name": "Yaratıcı / The Creator (Final)",
+          "hp": "5.000 HP (Normal) / 1 Vuruş (Testere!)",
+          "weakness": "Saw (Testere) veya Glass Sword + Flare",
+          "pattern": "Tüm partiye ağır Flare hasarı vurur.",
+          "strategy": "Ünlü Game Boy hatası/sırrı: Yüksek STR'li karakterle Testere (Saw) kullanırsan Yaratıcı tek hamlede anında ölür!"
+        }
+      ],
+      "items": [
+        {
+          "name": "Testere (Saw)",
+          "location": "16. Kat Dükkanı (Harabe Şehir)",
+          "effect": "Hedefin savunması kendi STR gücünden düşükse (Yaratıcı dahil!) TEK VURUŞTA öldürür!"
+        },
+        {
+          "name": "HP200 / Strong / Agility İksirleri",
+          "location": "Şehir dükkanları",
+          "effect": "İnsan karakterlerin istatistiklerini 99'a (HP'yi 999'a) kadar yükseltir."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "Yaratıcı'yı Tek Vuruşta Öldüren Testere (Saw) Sırrı",
+          "code": "İnsan karakterin STR değerini 99 yap -> 16. kattan SAW al -> Final bossta kullan!",
+          "desc": "Oyun tarihinin en ünlü RPG taktiği: Final bossu tek hamlede anında kesilir!"
+        },
+        {
+          "title": "Sınırsız Canlanma (Heart) & Kaydetme",
+          "code": "Herhangi bir anda menüden SAVE alabilirsin (savaş dışı)",
+          "desc": "Kalp (Heart) sayacı 0 olunca karakter kalıcı ölür; her boss öncesi kaydet!"
+        }
+      ]
+    },
+    {
+      "id": "bonksadventure-1989",
+      "title": "Bonk's Adventure",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "PC Engine",
+      "consoleColor": "#f97316",
+      "developer": "Red Company / Hudson Soft",
+      "genre": "Platform",
+      "playtime": "1 - 2 Saat",
+      "difficulty": "2/5",
+      "summary": "Koca kafalı taş devri kahramanı Bonk (PC Genjin) ile kafa atışları ve takla dalışlarıyla 5 tarih öncesi bölgeyi geçip Kral Drool'u yen.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Boxarts/Bonk%27s%20Adventure%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Titles/Bonk%27s%20Adventure%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Snaps/Bonk%27s%20Adventure%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Boxarts/PC%20Genjin%20-%20Pithecanthropus%20Computerurus%20%28Japan%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Titles/PC%20Genjin%20-%20Pithecanthropus%20Computerurus%20%28Japan%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016/Named_Snaps/PC%20Genjin%20-%20Pithecanthropus%20Computerurus%20%28Japan%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Bonk's Adventure TurboGrafx-16 PC Engine full walkthrough",
+        "vgmaps": "https://www.vgmaps.com/Atlas/TG16/index.htm#BonksAdventure",
+        "strategyWiki": "https://strategywiki.org/wiki/Bonk%27s_Adventure",
+        "hltb": "https://howlongtobeat.com/?q=Bonk%27s%20Adventure"
+      },
+      "quickTips": [
+        "HAVADA DÖNEREK SÜZÜLME (Bonk Spin): Zıpladıktan sonra Saldırı tuşuna hızlıca art arda basarsan Bonk havada dönerek süzülür ve çok geniş uçurumları rahatça aşar!",
+        "ET GÜÇLENDİRMELERİ (2 Aşama): Küçük Et Bonk'u sinirlendirir (1. seviye - yere vurunca şok dalgası çıkarır!); ikinci bir et yersen (veya Büyük Et yersen) KIZGIN KIRMIZI MOD'a geçer ve geçici ÖLÜMSÜZ olur!",
+        "Dişlerinle Duvar Tırmanma: Yüksek dikey duvarlara zıplayıp Saldırı tuşuna basarak Bonk'un dişleriyle duvara tutunup yukarı tırmanmasını sağlayabilirsin!"
+      ],
+      "chapters": [
+        {
+          "id": "bnk-c1",
+          "title": "Tur 1 - 3: Dinozor Vadisi, Yanardağ ve Dev Dinozorun Karnı",
+          "steps": [
+            {
+              "id": "bnk-1",
+              "text": "Tur 1 (Vadi & Şelale): Çiçeklere kafa atıp gizli kalp ve gülen yüzleri (Smiley) topla! Boss 1 – Giyotin Kafa (King Tamagon): Havadan kafa dalışıyla (Dive Bonk) tepesine in.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bnk-2",
+              "text": "Tur 2 (Yanardağ & Orman): Dikey duvarlara dişlerinle tırmanarak gizli bonus çiçeklerine ulaş (ekstra can verir!). Boss 2 – Kızıl Ejderha: Ateş püskürttükten sonra kafa dalışı yap.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bnk-3",
+              "text": "Tur 3 (Dev Dinozorun Midesi!): Dev Brontosaurus'un ağzından içine gir! Mide asidinden havada dönerek (Bonk Spin) geç; Boss 3 – Mide Ahtapotu'na üstten dalış yap.",
+              "tag": "BOSS"
+            }
+          ]
+        },
+        {
+          "id": "bnk-c2",
+          "title": "Tur 4 & 5: Buzul Dağı, Kral Drool'un Kalesi ve Final",
+          "steps": [
+            {
+              "id": "bnk-4",
+              "text": "Tur 4 (Buzul & Bulutlar): Kaygan zeminlerde küçük sıçramalarla kontrolü koru. Boss 4 – Mamut / Buz Şefi'ni et gücüyle sersemletip bitir.",
+              "tag": "BOSS"
+            },
+            {
+              "id": "bnk-5",
+              "text": "Tur 5 (Kral Drool'un Kalesi): Tüm eski bosslarla kısa rövanşlar yapacaksın (her biri öncesi kalp yenilemesi vardır). Havada süzülme tekniğiyle kale dikenlerini aş.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "bnk-6",
+              "text": "FİNAL BOSS – KRAL DROOL (King Drool): Tahtından zıplayıp dev ateş topları atar! Tam zıpladığında altından geçip yere indiği an kafasına Dive Bonk (dalış) indir! Yenince Prenses Za'yı kurtarırsın!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "bnk-map-1",
+          "name": "Taş Devri Moonland 5 Turluk Macera Haritası",
+          "theme": "jungle",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "Vadi → Yanardağ → Dev Dinozorun İçi → Buzul → Kral Drool Kalesi",
+          "layers": [
+            {
+              "kind": "island",
+              "points": "45,350 320,330 330,610 55,600",
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "TUR 1: DİNOZOR VADİSİ",
+              "lx": 70,
+              "ly": 395
+            },
+            {
+              "kind": "island",
+              "points": "355,210 615,210 620,490 360,490",
+              "fill": "#7c2d12",
+              "stroke": "#fb923c",
+              "label": "TUR 2: YANARDAĞ",
+              "lx": 385,
+              "ly": 250
+            },
+            {
+              "kind": "island",
+              "points": "645,330 890,330 895,610 650,610",
+              "fill": "#581c87",
+              "stroke": "#e879f9",
+              "label": "TUR 3: DİNOZOR MİDESİ",
+              "lx": 665,
+              "ly": 370
+            },
+            {
+              "kind": "island",
+              "points": "645,70 910,70 910,280 645,280",
+              "fill": "#0c4a6e",
+              "stroke": "#38bdf8",
+              "label": "TUR 4: BUZUL DAĞI",
+              "lx": 675,
+              "ly": 110
+            },
+            {
+              "kind": "room",
+              "x": 940,
+              "y": 110,
+              "w": 220,
+              "h": 480,
+              "fill": "#450a0a",
+              "stroke": "#facc15",
+              "label": "TUR 5: KRAL DROOL KALESİ"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 185 480 L 485 350 L 770 470 L 770 180 L 1050 350",
+              "color": "#facc15",
+              "dashed": false
+            }
+          ],
+          "pins": [
+            {
+              "id": "bnk-p1",
+              "x": 185,
+              "y": 480,
+              "type": "start",
+              "name": "Tur 1: Vadi Başlangıç",
+              "desc": "Et güçlendirmeleri ve gizli bonus çiçeklerini keşfet.",
+              "stepId": "bnk-1"
+            },
+            {
+              "id": "bnk-p2",
+              "x": 485,
+              "y": 350,
+              "type": "boss",
+              "name": "Tur 2: Yanardağ & Duvar Tırmanışı",
+              "desc": "Dişlerinle dikey duvarlara tırman!",
+              "stepId": "bnk-2"
+            },
+            {
+              "id": "bnk-p3",
+              "x": 770,
+              "y": 470,
+              "type": "secret",
+              "name": "Tur 3: Dev Dinozorun İçi",
+              "desc": "Mide asidini Bonk Spin ile havada süzülerek geç.",
+              "stepId": "bnk-3"
+            },
+            {
+              "id": "bnk-p4",
+              "x": 770,
+              "y": 180,
+              "type": "boss",
+              "name": "Tur 4: Buzul Dağı",
+              "desc": "Kaygan platformlar ve Buz Şefi.",
+              "stepId": "bnk-4"
+            },
+            {
+              "id": "bnk-p5",
+              "x": 1050,
+              "y": 350,
+              "type": "boss",
+              "name": "Tur 5: Kral Drool (Final)",
+              "desc": "Boss rövanşları ve Kral Drool final savaşı.",
+              "stepId": "bnk-6"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Kral Drool (Final Boss)",
+          "hp": "Yüksek",
+          "weakness": "Dive Bonk (Havadan Kafa Dalışı)",
+          "pattern": "Yüksek zıplamalar yapar ve ateş topları fırlatır.",
+          "strategy": "Zıpladığında altından geç, yere konduğu an tepesine kafa dalışı yapıp hemen sekerek uzaklaş."
+        }
+      ],
+      "items": [
+        {
+          "name": "Küçük & Büyük Et (Meat)",
+          "location": "Gizli çiçekler & yumurtalar",
+          "effect": "1. Et: Öfkeli şok dalgası. 2. Et: Geçici tam ölümsüzlük!"
+        },
+        {
+          "name": "Büyük Kalp (Crystal Heart)",
+          "location": "Boss zaferleri & gizli alanlar",
+          "effect": "Maksimum can barını kalıcı olarak artırır."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "PC Engine: Gizli Bonus Turları & Hızlı Can Kasma",
+          "code": "Yüksek çiçeklerin (Bonus Flowers) tam ortasına kafa atarak gir",
+          "desc": "Juggling (Hokkabazlık) ve Tırmanma mini oyunlarından 1-UP ve dev puanlar kazanırsın!"
+        }
+      ]
+    },
+    {
+      "id": "princeofpersia-1989",
+      "title": "Prince of Persia",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "MS-DOS",
+      "consoleColor": "#d97706",
+      "developer": "Jordan Mechner / Brøderbund",
+      "genre": "Sinematik Platform",
+      "playtime": "60 Dk (Gerçek Süre Sınırı!)",
+      "difficulty": "4/5",
+      "summary": "Vezir Jaffar'ın kum saati dolmadan (tam 60 dakika içinde!) 12 zindan ve saray katını geç, kılıç düellolarını kazan ve Prenses'i kurtar.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Prince%20of%20Persia%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Titles/Prince%20of%20Persia%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Prince%20of%20Persia%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Prince%20of%20Persia%20%28USA%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Titles/Prince%20of%20Persia%20%28USA%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Prince%20of%20Persia%20%28USA%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "Prince of Persia 1989 DOS full walkthrough all 12 levels under 60 minutes",
+        "vgmaps": "https://www.vgmaps.com/Atlas/PC/index.htm#PrinceOfPersia",
+        "strategyWiki": "https://strategywiki.org/wiki/Prince_of_Persia",
+        "hltb": "https://howlongtobeat.com/?q=Prince%20of%20Persia%201989"
+      },
+      "quickTips": [
+        "ADIM ADIM YÜRÜME (SHIFT Tuşu): Dikenli çukurların ve bıçaklı kapanların (Chopper) yanından geçerken [SHIFT] tuşuna basılı tutarak tek adım yürü! Dikenlere yavaş yürüyerek girdiğinde ÖLMEZSİN, sadece koşarsan ölürsün!",
+        "KILIÇ DÜELLOSU ALTIN KURALI: Rastgele saldırma! Önce [UP] ile rakibin kılıcını blokla (Parry), kılıçlar çarpıştığı o çınlama anında hemen saldırıya ([SHIFT]) bas — bu 'Parry-Riposte' hamlesi en zorlu muhafızları bile kolayca keser!",
+        "SÜRE YÖNETİMİ: 60 dakikalık gerçek zamanlı sayaç sen öldüğünde de akmaya devam eder! Her bölümde mutlaka +1 Max Can veren Büyük Kırmızı İksirleri (Large Potion) topla."
+      ],
+      "chapters": [
+        {
+          "id": "pop-c1",
+          "title": "Bölüm 1 - 4: Zindandan Kaçış, İlk Kılıç, İskelet ve Ayna!",
+          "steps": [
+            {
+              "id": "pop-1",
+              "text": "Bölüm 1: Önce SOLA git! Yerin çökmesinden kaçıp en soldaki odadan KILICINI mutlaka al (kılıçsız muhafızı geçemezsin!). Sonra sağdaki muhafızı indirip 2. kata çık.",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "pop-2",
+              "text": "Bölüm 2 & 3: Bölüm 3'ün sonunda ÖLÜMSÜZ İSKELET (Skeleton) çıkar! Kılıcın onu öldüremez — onu sürekli iterek köprünün solundaki boşluktan aşağı düşür! (Zamanlı kapı için yerdeki düğmeye basıp hiç durmadan koş.)",
+              "tag": "BOSS"
+            },
+            {
+              "id": "pop-3",
+              "text": "Bölüm 4 (Sihirli Ayna): Çıkış kapısını açtıktan sonra geri dönerken önüne AYNA çıkar! Koşarak aynanın İÇİNDEN ATLA — içinden senin GÖLGEN (Shadow) ayrılır ve canın 1'e iner; hemen sağa koşup çık!",
+              "tag": "GİZLİ"
+            }
+          ]
+        },
+        {
+          "id": "pop-c2",
+          "title": "Bölüm 5 - 8: Gölge Hırsızı, Şişman Muhafız, Düşüş ve Fare Dostu",
+          "steps": [
+            {
+              "id": "pop-4",
+              "text": "Bölüm 5 & 6: Bölüm 5'te Gölgen büyük iksiri senden önce çalar (normaldir!). Bölüm 6'da Şişman Muhafız'ı (Fat Guard) blok+karşı vuruşla yen; çıkışta Gölgen kapıyı kapatır -> SOLDAKİ DERİN BOŞLUĞA ATLA (ölmeyeceksin, 7. bölüme geçersin!)",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "pop-5",
+              "text": "Bölüm 7 (Yeşil Yavaş Düşme İksiri): En soldaki çıkıntıdaki YEŞİL İKSİRİ (Feather Fall) iç ve en soldaki derin boşluğa atlayarak doğrudan çıkış katına süzül!",
+              "tag": "GİZLİ"
+            },
+            {
+              "id": "pop-6",
+              "text": "Bölüm 8 (Prenses'in Faresi): Çıkış kapısı kilitlenir ve geri dönemezsin! Panik yapma, 15 saniye kapının önünde BEKLE — Prenses'in gönderdiği küçük beyaz fare düğmeye basıp kapıyı açacak!",
+              "tag": "GİZLİ"
+            }
+          ]
+        },
+        {
+          "id": "pop-c3",
+          "title": "Bölüm 9 - 12: Saray, Gölge Birleşimi ve Vezir Jaffar (Final)",
+          "steps": [
+            {
+              "id": "pop-7",
+              "text": "Bölüm 9, 10 & 11: Sarayın bıçak tuzakları ve zorlu muhafızları! Bölüm 9'da ekranı ters çeviren (upside-down) yeşil iksire dikkat — içersen tekrar aynı iksirden içip düzelt.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "pop-8",
+              "text": "Bölüm 12 – GÖLGE İLE BİRLEŞME (KRİTİK BULMACA!): Köprüde Gölgenle karşılaştığında ONA VURMA (ona vurursan kendi canın da gider!). [DOWN] tuşuna basıp KILICINI KININA SOK! Gölgen de kılıcını sokar; üzerine doğru yürü ve BİRLEŞ! Artık soldaki boşlukta görünmez köprü açılır!",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "pop-9",
+              "text": "FİNAL BOSS – VEZİR JAFFAR: Blok + anında karşı saldırı (Parry-Riposte) ile Jaffar'ı indir! Yendiğinde kum saati kırılır, soldan koşup Prenses'e ulaş ve oyunu bitir!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "pop-map-1",
+          "name": "Pers Zindanları & Saray Kulesi (12 Katlı Tırmanış Haritası)",
+          "theme": "castle",
+          "width": 1200,
+          "height": 720,
+          "subtitle": "60 Dakika Kum Saati • Zindanlar (1–7) → Fare Kapısı (8) → Saray (9–11) → Gölge & Jaffar (12)",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 465,
+              "w": 520,
+              "h": 190,
+              "fill": "#3b2314",
+              "stroke": "#d97706",
+              "label": "KAT 1–4: ZİNDANLAR (KILIÇ, İSKELET & AYNA)"
+            },
+            {
+              "kind": "room",
+              "x": 620,
+              "y": 465,
+              "w": 530,
+              "h": 190,
+              "fill": "#1e293b",
+              "stroke": "#94a3b8",
+              "label": "KAT 5–8: DERİN GEÇİT, YEŞİL İKSİR & FARE"
+            },
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 230,
+              "w": 520,
+              "h": 190,
+              "fill": "#1e3a8a",
+              "stroke": "#38bdf8",
+              "label": "KAT 9–11: SARAY MUHAFIZLARI & TUZAKLAR"
+            },
+            {
+              "kind": "room",
+              "x": 620,
+              "y": 75,
+              "w": 530,
+              "h": 345,
+              "fill": "#450a0a",
+              "stroke": "#facc15",
+              "label": "KAT 12: GÖLGE BİRLEŞİMİ, JAFFAR & PRENSES"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 160 565 L 480 565 L 760 565 L 1030 565 L 1030 440 L 180 440 L 180 325 L 880 325 L 880 175",
+              "color": "#facc15",
+              "dashed": false
+            }
+          ],
+          "pins": [
+            {
+              "id": "pop-p1",
+              "x": 160,
+              "y": 565,
+              "type": "start",
+              "name": "Kat 1: İlk Kılıç (Sola Git!)",
+              "desc": "En soldaki odadan kılıcını almadan muhafıza çıkma.",
+              "stepId": "pop-1"
+            },
+            {
+              "id": "pop-p2",
+              "x": 460,
+              "y": 565,
+              "type": "secret",
+              "name": "Kat 3 (İskelet) & Kat 4 (Ayna)",
+              "desc": "İskeleti boşluğa it; Kat 4'te aynadan koşarak atla!",
+              "stepId": "pop-3"
+            },
+            {
+              "id": "pop-p3",
+              "x": 775,
+              "y": 565,
+              "type": "secret",
+              "name": "Kat 6–7: Boşluğa Atla & Yeşil İksir",
+              "desc": "Kat 6'da sol boşluğa atla, Kat 7'de yavaş düşme iksiri iç!",
+              "stepId": "pop-5"
+            },
+            {
+              "id": "pop-p4",
+              "x": 1030,
+              "y": 565,
+              "type": "secret",
+              "name": "Kat 8: Beyaz Fareyi Bekle (15 sn)",
+              "desc": "Kapıda bekle, Prenses'in faresi düğmeye basacak!",
+              "stepId": "pop-6"
+            },
+            {
+              "id": "pop-p5",
+              "x": 880,
+              "y": 325,
+              "type": "secret",
+              "name": "Kat 12: Kılıcını Kınına Sok (Gölge!)",
+              "desc": "[DOWN] ile kılıcı sakla ve Gölgenle birleşip görünmez köprüyü aç!",
+              "stepId": "pop-8"
+            },
+            {
+              "id": "pop-p6",
+              "x": 880,
+              "y": 175,
+              "type": "boss",
+              "name": "Final: Vezir Jaffar & Prenses",
+              "desc": "Blok + karşı saldırı ile Jaffar'ı yen!",
+              "stepId": "pop-9"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Ölümsüz İskelet (Kat 3)",
+          "hp": "Ölümsüz",
+          "weakness": "Sol Boşluğa İtme",
+          "pattern": "Çok seri saldırır ve bloklar.",
+          "strategy": "Onu sola doğru geri itip kırık köprüden aşağı düşür."
+        },
+        {
+          "name": "Vezir Jaffar (Kat 12 Final)",
+          "hp": "6 Bar",
+          "weakness": "Parry-Riposte (Blok + Anında Vuruş)",
+          "pattern": "Oyunun en hızlı ve agresif kılıç ustası.",
+          "strategy": "Saldırma tuşuna rastgele basma! Her hamlesini [UP] ile karşıla, kılıçlar çarpıştığı saniyede hemen vur!"
+        }
+      ],
+      "items": [
+        {
+          "name": "Büyük Kırmızı İksir",
+          "location": "Her katta 1 gizli oda",
+          "effect": "Maksimum can kapasiteni kalıcı olarak +1 artırır!"
+        },
+        {
+          "name": "Yeşil Yavaş Düşme İksiri",
+          "location": "Kat 7 sol üst",
+          "effect": "Yüksekten düşerken süzülmeni sağlar."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "MS-DOS Efsanevi 'MEGAHIT' Hile Modu!",
+          "code": "Oyunu komut satırından: prince megahit (v1.0) veya prince improved (v1.3) ile başlat",
+          "desc": "Hile modu açılır! Oyun içinde: [SHIFT]+[L] = Sonraki Bölüm, [SHIFT]+[T] = +1 Max Can, [+] = Ekstra Süre, [K] = Odadaki Muhafızı Öldür!"
+        }
+      ]
+    },
+    {
+      "id": "simcity-1989",
+      "title": "SimCity",
+      "year": 1989,
+      "decade": "1980'ler",
+      "console": "MS-DOS",
+      "consoleColor": "#059669",
+      "developer": "Maxis (Will Wright)",
+      "genre": "Şehir Kurma / Yönetim",
+      "playtime": "Sonsuz (Megalopolis 500k+)",
+      "difficulty": "3/5",
+      "summary": "Sıfırdan bir metropol kur, RCI dengesini ve vergileri yönet, felaketleri atlat ve 500.000 nüfuslu Megalopolis hedefine ulaş.",
+      "media": {
+        "boxart": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/SimCity%20%28USA%29.png",
+        "title": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Titles/SimCity%20%28USA%29.png",
+        "snap": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/SimCity%20%28USA%29.png",
+        "boxartAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/SimCity%20%28Europe%29.png",
+        "titleAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Titles/SimCity%20%28Europe%29.png",
+        "snapAlt": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/SimCity%20%28Europe%29.png"
+      },
+      "resources": {
+        "youtubeQuery": "SimCity Classic 1989 SNES DOS Megalopolis guide donut layout",
+        "vgmaps": "https://www.vgmaps.com/Atlas/SNES/index.htm#SimCity",
+        "strategyWiki": "https://strategywiki.org/wiki/SimCity",
+        "hltb": "https://howlongtobeat.com/?q=SimCity%201989"
+      },
+      "quickTips": [
+        "OYUNU KIRAN ULAŞIM SIRRI – YOL YERİNE TREN RAYI!: Klasik SimCity'de vatandaşlar SADECE Tren Rayı (Rail) ile her yere gidebilir! Raylar asla TRAFİK SIKIŞIKLIĞI yaratmaz, SIFIR HAVA KİRLİLİĞİ üretir ve yollarla aynı maliyettedir!",
+        "EN VERİMLİ ŞEHİR PLANI – 'DONUT BLOK' (3x3 Düzen): 8 adet 3x3 bölgeyi (Konut/Ticaret) kare halka (donut) şeklinde diz, ortasındaki 3x3 boşluğa PARK veya POLİS MERKEZİ koy ve dışını raylarla çevir! Arsa değeri tavan yapar ve gökdelenler (TOP) hızla çıkar.",
+        "VERGİ ORANI ALTIN KURALI: Vergiyi %7'de tutmak en istikrarlı büyümeyi sağlar. Acil nakit gerekirse yılın Aralık ayında vergiyi %20'ye çıkarıp Ocak'ta geri %7'ye indir (SNES/DOS hilesi)!"
+      ],
+      "chapters": [
+        {
+          "id": "sc-c1",
+          "title": "1. Aşama: Şehir Kurulumu (0 -> 20.000 Nüfus) ve Bütçe Dengesi",
+          "steps": [
+            {
+              "id": "sc-1",
+              "text": "Başlangıç (0 -> 2.000): Haritanın köşesine 1 Kömür Santrali (Coal Power) kur (hava kirliliğini şehirden uzak tut!). 2 Konut (R), 1 Ticaret (C), 1 Sanayi (I) oranını koru.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "sc-2",
+              "text": "İlk yıllarda Polis ve İtfaiye'yi çok erken dikme — bakım maliyetleri bütçeyi batırır! Nüfus 5.000'i geçip suç artınca stratejik noktalara yerleştir.",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "sc-3",
+              "text": "RCI Göstergesini İzle: Sağdaki R-C-I çubuklarından hangisi yukarıdaysa sadece o bölgeden inşa et. Sanayi'yi haritanın dış kenarlarına (kirliliğin yarısı harita dışına taşar!) yerleştir!",
+              "tag": "GİZLİ"
+            }
+          ]
+        },
+        {
+          "id": "sc-c2",
+          "title": "2. Aşama: Metropol (100.000+) ve Megalopolis (500.000 Nüfus!)",
+          "steps": [
+            {
+              "id": "sc-4",
+              "text": "Stadyum, Liman ve Havalimanı: Nüfus 15k–30k arasında halk Stadyum (Konut talebi), Liman (Sanayi) ve Havalimanı (Ticaret) ister; bunları yapmadan nüfus tavan yapar!",
+              "tag": "KAÇIRILABİLİR"
+            },
+            {
+              "id": "sc-5",
+              "text": "Kömürden Nükleere Geçiş (Dikkat!): Nükleer Santral sıfır kirlilik üretir ama Felaketler açıksa erime (Meltdown) riski taşır; erimeyi önlemek için nükleer santrali su kenarına, şehirden uzağa koy veya felaketleri kapat.",
+              "tag": "İPUCU"
+            },
+            {
+              "id": "sc-6",
+              "text": "MEGALOPOLİS (500.000 Nüfus): Tüm yolları Raylara çevir, su kıyısındaki (Waterfront) arazileri yüksek değerli Ticaret (C) ve Konut (R) Donut bloklarıyla doldur. 500.000'e ulaştığında Mario/Büyük Ödül heykelini açarsın!",
+              "tag": "BOSS"
+            }
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "id": "sc-map-1",
+          "name": "Megalopolis İdeal Şehir Planlama & Donut Blok Şeması",
+          "theme": "overworld",
+          "width": 1200,
+          "height": 700,
+          "subtitle": "Kenarlarda Sanayi/Santral (Kirlilik Dışarı Taşar!) • Merkezde Raylı Donut Bloklar • Su Kıyısı = Max Değer",
+          "layers": [
+            {
+              "kind": "room",
+              "x": 45,
+              "y": 55,
+              "w": 300,
+              "h": 590,
+              "fill": "#78350f",
+              "stroke": "#f59e0b",
+              "label": "DIŞ KENAR: SANAYİ & SANTRALLER"
+            },
+            {
+              "kind": "room",
+              "x": 385,
+              "y": 55,
+              "w": 460,
+              "h": 590,
+              "fill": "#14532d",
+              "stroke": "#4ade80",
+              "label": "MERKEZ: 3x3 DONUT BLOKLAR (KONUT & TİCARET)"
+            },
+            {
+              "kind": "room",
+              "x": 545,
+              "y": 270,
+              "w": 140,
+              "h": 140,
+              "fill": "#065f46",
+              "stroke": "#34d399",
+              "label": "PARK / POLİS"
+            },
+            {
+              "kind": "water",
+              "x": 885,
+              "y": 55,
+              "w": 270,
+              "h": 590,
+              "label": "NEHİR / SAHİL (MAX ARSA DEĞERİ!)"
+            }
+          ],
+          "paths": [
+            {
+              "d": "M 365 110 L 865 110 L 865 595 L 365 595 Z",
+              "color": "#facc15",
+              "dashed": true
+            },
+            {
+              "d": "M 365 340 L 865 340",
+              "color": "#facc15",
+              "dashed": true
+            }
+          ],
+          "pins": [
+            {
+              "id": "sc-p1",
+              "x": 195,
+              "y": 170,
+              "type": "item",
+              "name": "Dış Kenar Sanayi & Santral",
+              "desc": "Kirliliğin yarısı harita dışına çıkar, merkeze ulaşmaz!",
+              "stepId": "sc-3"
+            },
+            {
+              "id": "sc-p2",
+              "x": 615,
+              "y": 340,
+              "type": "secret",
+              "name": "Donut Blok Merkezi (Park/Polis)",
+              "desc": "8 bölgeyi halka yapıp ortasına Park koy -> Gökdelenler hızla büyür!",
+              "stepId": "sc-6"
+            },
+            {
+              "id": "sc-p3",
+              "x": 455,
+              "y": 110,
+              "type": "secret",
+              "name": "Sıfır Trafikli Tren Rayı Ağı",
+              "desc": "Yol yerine sadece Ray döşe: 0 Trafik + 0 Kirlilik!",
+              "stepId": "sc-6"
+            },
+            {
+              "id": "sc-p4",
+              "x": 1015,
+              "y": 280,
+              "type": "start",
+              "name": "Su Kıyısı (Waterfront) Altın Kuşağı",
+              "desc": "Su kenarına kurulan R ve C bölgeleri en yüksek arsa değerini verir!",
+              "stepId": "sc-6"
+            },
+            {
+              "id": "sc-p5",
+              "x": 195,
+              "y": 520,
+              "type": "boss",
+              "name": "Havalimanı, Liman & Stadyum",
+              "desc": "30.000+ nüfus tavanını kırmak için üçü de şart!",
+              "stepId": "sc-4"
+            }
+          ]
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Büyük Canavar (Godzilla/Bowser) & Deprem Felaketleri",
+          "hp": "Felaket Yönetimi",
+          "weakness": "İtfaiye + Hızlı Buldozer Ateş Kesme",
+          "pattern": "Canavar şehri yakar, nükleer santrale giderse erime yaratır!",
+          "strategy": "Yangın çıkınca etrafındaki binaları buldozerle hızla yıkıp ateşin yayılmasını kes; hemen İtfaiye yerleştir."
+        }
+      ],
+      "items": [
+        {
+          "name": "Tren Rayı (Railroad)",
+          "location": "İnşaat Menüsü",
+          "effect": "Klasik SimCity'de sıfır trafik ve sıfır kirlilikle yolların tamamen yerini alır!"
+        },
+        {
+          "name": "Özel Hediyeler (Belediye Binası, Hayvanat Bahçesi, Heykel)",
+          "location": "Nüfus dönüm noktaları",
+          "effect": "Çevre arsa değerini dramatik biçimde artırır."
+        }
+      ],
+      "cheats": [
+        {
+          "title": "MS-DOS: Anında +10.000 $ Para Hilesi!",
+          "code": "Oyun sırasında klavyede [SHIFT] basılı tut + F U N D yaz (Not: Çok sık yaparsan Deprem tetikler!)",
+          "desc": "Klasik DOS sürümünün ünlü para kodu! (Güvenli kullanım: 2–3 kez yap, 8. kezde deprem çıkar.)"
+        },
+        {
+          "title": "SNES Sürümü: 999.999 $ Sınırsız Bütçe Hilesi",
+          "code": "Tüm paranı harca -> Yıl sonu bütçe ekranında [L] tuşuna basılı tut -> tüm fonları %0 yap -> çık -> tekrar girip %100 yap!",
+          "desc": "SNES sürümünde bütçe taşmasıyla kasan anında 999.999 $ dolar!"
+        }
+      ]
+    }
+  ]
+}

@@ -5,9 +5,16 @@
   "packs": [
     {
       "id": "pack-1980s-p2",
-      "name": "1980'ler Klasikleri – Paket 2 (12 Yeni Oyun)",
+      "name": "1980'ler Klasikleri – Paket 2 (12 Oyun)",
       "version": "1.0",
       "url": "packs/1980ler_p2.json",
+      "gameCount": 12
+    },
+    {
+      "id": "pack-1980s-p3",
+      "name": "1980'ler Klasikleri – Paket 3 (12 Oyun – 80'ler Final)",
+      "version": "1.0",
+      "url": "packs/1980ler_p3.json",
       "gameCount": 12
     }
   ]
