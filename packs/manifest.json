@@ -9,6 +9,13 @@
       "version": "2.0",
       "url": "packs/1980ler_tam.json",
       "gameCount": 60
+    },
+    {
+      "id": "pack-1990s-full",
+      "name": "1990'lar Tam Arşivi (60 Oyun – 16-Bit & 3B Devrimi)",
+      "version": "1.0",
+      "url": "packs/1990lar_tam.json",
+      "gameCount": 60
     }
   ]
 }
