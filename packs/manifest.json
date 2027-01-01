@@ -16,6 +16,20 @@
       "version": "1.0",
       "url": "packs/1990lar_tam.json",
       "gameCount": 60
+    },
+    {
+      "id": "pack-2000-full",
+      "name": "2000 Yılı Tam Arşivi (24 Oyun)",
+      "version": "1.0",
+      "url": "packs/2000_tam.json",
+      "gameCount": 24
+    },
+    {
+      "id": "pack-2001-full",
+      "name": "2001 Yılı Tam Arşivi (24 Oyun)",
+      "version": "1.0",
+      "url": "packs/2001_tam.json",
+      "gameCount": 24
     }
   ]
 }
