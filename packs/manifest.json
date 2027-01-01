@@ -1,0 +1,14 @@
+{
+  "app": "RehberAtlas",
+  "minVersion": "1.1",
+  "updatedAt": "2027-01-01",
+  "packs": [
+    {
+      "id": "pack-1980s-p2",
+      "name": "1980'ler Klasikleri – Paket 2 (12 Yeni Oyun)",
+      "version": "1.0",
+      "url": "packs/1980ler_p2.json",
+      "gameCount": 12
+    }
+  ]
+}
