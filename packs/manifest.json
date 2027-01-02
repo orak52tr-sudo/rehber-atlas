@@ -30,6 +30,13 @@
       "version": "1.0",
       "url": "packs/2001_tam.json",
       "gameCount": 24
+    },
+    {
+      "id": "pack-2002-full",
+      "name": "2002 Yılı Tam Arşivi (24 Oyun)",
+      "version": "1.0",
+      "url": "packs/2002_tam.json",
+      "gameCount": 24
     }
   ]
 }
